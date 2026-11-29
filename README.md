@@ -4,30 +4,30 @@
 
 ---
 
-## 📅 Saturday, 28 November 2026
+## 📅 Sunday, 29 November 2026
 
 ---
 
 ## 🌤️ London Weather
 
-**7°C** (feels like 4°C) — Light drizzle
-High 11°C / Low 5°C &nbsp;|&nbsp; Humidity 85%
+**10°C** (feels like 8°C) — Sunny
+High 10°C / Low 7°C &nbsp;|&nbsp; Humidity 79%
 
-> 🌧️ Cold and wet — layers plus a waterproof.
+> 🧣 Chilly out. A jacket and scarf will do.
 
 ---
 
 ## 🗞️ World News
 
 ### 📰 BBC News
-- [Argentina's bid to stop Falklands oil drilling rejected](https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss)
-- [Pensions and benefits services still down after 'cyber incident'](https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss)
-- [Two staff killed in Israeli strike on Gaza medical clinic, MSF says](https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss)
+- [Israeli leadership rivals seek to 'bridge substantial differences' in talks](https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss)
+- [Education secretary says curriculum shake-up will help teenagers 'find their passion'](https://www.bbc.co.uk/news/articles/ckp80j72nry5o?at_medium=RSS&at_campaign=rss)
+- [Man charged with 16-year-old girl's murder](https://www.bbc.co.uk/news/articles/cw7v21gpmer4o?at_medium=RSS&at_campaign=rss)
 
 ### 🌍 Al Jazeera
-- [Court rejects Argentina’s request to stop UK oil activity near Falklands](https://www.aljazeera.com/news/2026/11/28/court-rejects-argentinas-request-to-stop-uk-oil-activity-near-falklands?traffic_source=rss)
-- [Bootleg alcohol poisonings in Iran see dozens dead and badly injured](https://www.aljazeera.com/news/2026/11/28/bootleg-alcohol-poisonings-in-iran-see-dozens-dead-and-badly-injured?traffic_source=rss)
-- [Norse Atlantic ends flights: How Iran war continues to batter aviation](https://www.aljazeera.com/news/2026/11/28/norse-atlantic-ends-flights-how-iran-war-continues-to-batter-aviation?traffic_source=rss)
+- [Arsenal vs Manchester City LIVE: Premier League](https://www.aljazeera.com/sports/liveblog/2026/11/29/arsenal-vs-manchester-city-live-premier-league?traffic_source=rss)
+- [Eisenkot, Netanyahu hold talks: Can they agree on a unity government?](https://www.aljazeera.com/news/2026/11/29/eisenkot-netanyahu-hold-talks-can-they-agree-on-a-unity-government?traffic_source=rss)
+- [Sudan’s disappeared: Displacement and detentions tear families apart](https://www.aljazeera.com/features/2026/11/29/sudans-disappeared-displacement-and-detainment-tears-families-apart?traffic_source=rss)
 
 ### 🌐 The Guardian
 - [Mad about mara: the DIY dance movement helping young Nigerians escape the daily grind](https://www.theguardian.com/world/2026/nov/27/mad-about-mara-the-diy-dance-movement-helping-young-nigerians-escape-the-daily-grind)
@@ -39,19 +39,19 @@ High 11°C / Low 5°C &nbsp;|&nbsp; Humidity 85%
 ## ⚽ Sports
 
 ### 🏟️ BBC Sport
-- [Will 2024 version of Palmer ever re-emerge for Chelsea?](https://www.bbc.co.uk/sport/football/articles/cwzd9yj44190o?at_medium=RSS&at_campaign=rss)
-- [How a football team rebuilt after 19 players died in plane crash](https://www.bbc.co.uk/sport/football/articles/ck0ev91zlwgpo?at_medium=RSS&at_campaign=rss)
-- [Are these three brothers British skiing's next family dynasty?](https://www.bbc.co.uk/sport/articles/c61wrqxgyd2no?at_medium=RSS&at_campaign=rss)
+- [England hold nerve to seal T20 series victory](https://www.bbc.co.uk/sport/cricket/articles/c8752qglyp5xo?at_medium=RSS&at_campaign=rss)
+- [Arsenal v Man City: The title showdown that probably doesn't matter](https://www.bbc.co.uk/sport/football/articles/ck9q8yj9893do?at_medium=RSS&at_campaign=rss)
+- [A defence fit for relegation - no Man Utd honeymoon for Pochettino](https://www.bbc.co.uk/sport/football/articles/cq62pz0ew2kno?at_medium=RSS&at_campaign=rss)
 
 ### 📺 Sky Sports Football
-- [Man Utd vs Brentford team news LIVE!](https://www.skysports.com/football/manchester-united-vs-brentford/live/559561)
-- [Spurs make super comeback against Lakers to book NBA Cup knockout spot](https://www.skysports.com/watch/video/13617422/los-angeles-lakers-san-antonio-spurs-nba-highlights)
-- [Northern Ireland’s McKibbin in contention at Australian PGA Championship](https://www.skysports.com/watch/video/13617454/australian-pga-championship-day-three-highlights)
+- [Crocombe delivers England series win as Marsh ton in vain for Australia](https://www.skysports.com/cricket/news/12040/13617898/england-clinch-t20-series-win-vs-australia-mitch-marsh-hundred-in-vain-for-hosts-as-henry-crocombe-delivers-decisive-blow)
+- [Marsh's 'piano playing' comes in losing cause as Australia beaten again](https://www.skysports.com/cricket/live-blog/12040/13617441/australia-vs-england-fourth-t20-live-latest-cricket-score-and-updates-from-the-sydney-cricket-ground-as-harry-brooks-side-target-series-win)
+- [Argentina move in front vs Scotland at Twickenham LIVE!](https://www.skysports.com/rugby-union/live-blog/12040/13617585/france-vs-south-africa-live-nations-championship-grand-final-updates-latest-scores-team-news-commentary-from-allianz-stadium-twickenham)
 
 ### 🏅 The Guardian Sport
-- [USWNT seal Women’s World Cup qualification with 8-0 win over El Salvador](https://www.theguardian.com/football/2026/nov/27/uswnt-el-salvador-womens-world-cup-qualifier)
-- [Manchester United v Brentford buildup, Premier League news and more – matchday live](https://www.theguardian.com/football/live/2026/nov/28/manchester-united-v-brentford-buildup-premier-league-news-and-more-matchday-live)
-- [Columbus Crew eliminate Messi and Inter Miami from MLS playoffs with stoppage-time strike](https://www.theguardian.com/football/2026/nov/27/inter-miami-columbus-crew-mls-playoffs-lionel-messi)
+- [Everton v Liverpool: Premier League – live](https://www.theguardian.com/football/live/2026/nov/29/everton-v-liverpool-premier-league-live)
+- [Michigan’s Chick-fil-A sandwiches go up in smoke after record loss to Ohio State](https://www.theguardian.com/sport/2026/nov/28/michigan-ohio-state-45-0-kyle-whittingham-locker-room-fire)
+- [Manchester United need it to be their darkest hour on the pitch to avoid unthinkable | Jonathan Wilson](https://www.theguardian.com/football/2026/nov/28/manchester-united-mauricio-pochettino-brentford-relegation-threat)
 
 ### 🏈 ESPN
 - Could not fetch ESPN feed: no element found: line 1, column 0
@@ -61,9 +61,9 @@ High 11°C / Low 5°C &nbsp;|&nbsp; Humidity 85%
 ## 📊 Markets
 
 ### ₿ Bitcoin (BTC/USD)
-**$59,009**
-vs yesterday's close: 🔴 ▼ $-863 (-1.44%)
-Trend: 📉 Below 7d MA by 2.1%
+**$59,605**
+vs yesterday's close: 🟢 ▲ +$274 (+0.46%)
+Trend: ➡️ Flat around 7d MA (-0.8%)
 
 ### 🇺🇸 S&P 500
 **7,297.5**
@@ -72,4 +72,4 @@ Trend: 📈 Above 7d MA by 1.5%
 
 ---
 
-<sub>Last updated: 2026-11-28 13:54 GMT</sub>
+<sub>Last updated: 2026-11-29 13:57 GMT</sub>
