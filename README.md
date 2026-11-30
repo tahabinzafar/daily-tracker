@@ -4,54 +4,54 @@
 
 ---
 
-## 📅 Sunday, 29 November 2026
+## 📅 Monday, 30 November 2026
 
 ---
 
 ## 🌤️ London Weather
 
-**10°C** (feels like 8°C) — Sunny
-High 10°C / Low 7°C &nbsp;|&nbsp; Humidity 79%
+**12°C** (feels like 8°C) — Patchy rain nearby
+High 12°C / Low 7°C &nbsp;|&nbsp; Humidity 82%
 
-> 🧣 Chilly out. A jacket and scarf will do.
+> 🌧️ Cold and wet — layers plus a waterproof.
 
 ---
 
 ## 🗞️ World News
 
 ### 📰 BBC News
-- [Israeli leadership rivals seek to 'bridge substantial differences' in talks](https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss)
-- [Education secretary says curriculum shake-up will help teenagers 'find their passion'](https://www.bbc.co.uk/news/articles/ckp80j72nry5o?at_medium=RSS&at_campaign=rss)
-- [Man charged with 16-year-old girl's murder](https://www.bbc.co.uk/news/articles/cw7v21gpmer4o?at_medium=RSS&at_campaign=rss)
+- [Spain's right-wing parties look to form coalition as Sánchez quits Socialist Party over election loss](https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss)
+- [Two men plead guilty to burglary at home of William and Catherine](https://www.bbc.co.uk/news/articles/cqm25l1m7rl5o?at_medium=RSS&at_campaign=rss)
+- [PM says Channel 4 must 'listen carefully' to abuse victims over Huw Edwards film](https://www.bbc.co.uk/news/articles/c9ly4zz6vr22o?at_medium=RSS&at_campaign=rss)
 
 ### 🌍 Al Jazeera
-- [Arsenal vs Manchester City LIVE: Premier League](https://www.aljazeera.com/sports/liveblog/2026/11/29/arsenal-vs-manchester-city-live-premier-league?traffic_source=rss)
-- [Eisenkot, Netanyahu hold talks: Can they agree on a unity government?](https://www.aljazeera.com/news/2026/11/29/eisenkot-netanyahu-hold-talks-can-they-agree-on-a-unity-government?traffic_source=rss)
-- [Sudan’s disappeared: Displacement and detentions tear families apart](https://www.aljazeera.com/features/2026/11/29/sudans-disappeared-displacement-and-detainment-tears-families-apart?traffic_source=rss)
+- [Lebanon detains Syrian general wanted over 2013 Ghouta chemical attacks](https://www.aljazeera.com/news/2026/11/30/lebanon-detains-syrian-general-wanted-over-2013-ghouta-chemical-attacks?traffic_source=rss)
+- [Security shake-up in Iran hints at consolidation of power by supreme leader](https://www.aljazeera.com/news/2026/11/30/security-shake-up-in-iran-hint-at-consolidation-of-power-by-supreme-leader?traffic_source=rss)
+- [Are Yemen’s warring parties any closer to peace as they trade attacks?](https://www.aljazeera.com/news/2026/11/30/yemen-warring-parties-closer-peace-trade-strikes?traffic_source=rss)
 
 ### 🌐 The Guardian
+- [Civilians reportedly killed in wave of covert UAE-US strikes in Somalia](https://www.theguardian.com/global-development/2026/nov/30/somalia-ghost-drone-secret-airstrikes-civilians-killed-us-uae-islamic-state)
 - [Mad about mara: the DIY dance movement helping young Nigerians escape the daily grind](https://www.theguardian.com/world/2026/nov/27/mad-about-mara-the-diy-dance-movement-helping-young-nigerians-escape-the-daily-grind)
 - [‘I’m no longer a UAE official’: UN hopeful Lana Nusseibeh tries to shake off Sudan record](https://www.theguardian.com/world/2026/nov/26/lana-nusseibeh-uae-sudan-un-secretary-general)
-- [At least 31 killed as fuel tanker crash ignites large fire on Cairo highway](https://www.theguardian.com/world/2026/nov/25/people-killed-fuel-tanker-crash-ignites-large-fire-cairo-highway)
 
 ---
 
 ## ⚽ Sports
 
 ### 🏟️ BBC Sport
-- [England hold nerve to seal T20 series victory](https://www.bbc.co.uk/sport/cricket/articles/c8752qglyp5xo?at_medium=RSS&at_campaign=rss)
-- [Arsenal v Man City: The title showdown that probably doesn't matter](https://www.bbc.co.uk/sport/football/articles/ck9q8yj9893do?at_medium=RSS&at_campaign=rss)
-- [A defence fit for relegation - no Man Utd honeymoon for Pochettino](https://www.bbc.co.uk/sport/football/articles/cq62pz0ew2kno?at_medium=RSS&at_campaign=rss)
+- [Blatant handball? Foul? Hair pull? - Man City fury in Arsenal draw](https://www.bbc.co.uk/sport/football/articles/c9m2j7nxg8kmo?at_medium=RSS&at_campaign=rss)
+- [Sandpapergate: Can ball-tracking stats tell us what happened and when?](https://www.bbc.co.uk/sport/cricket/articles/cx5y1e4v68l5o?at_medium=RSS&at_campaign=rss)
+- [Ireland's Osborne a doubt for Six Nations start](https://www.bbc.co.uk/sport/rugby-union/articles/cw8083xypdr3o?at_medium=RSS&at_campaign=rss)
 
 ### 📺 Sky Sports Football
-- [Crocombe delivers England series win as Marsh ton in vain for Australia](https://www.skysports.com/cricket/news/12040/13617898/england-clinch-t20-series-win-vs-australia-mitch-marsh-hundred-in-vain-for-hosts-as-henry-crocombe-delivers-decisive-blow)
-- [Marsh's 'piano playing' comes in losing cause as Australia beaten again](https://www.skysports.com/cricket/live-blog/12040/13617441/australia-vs-england-fourth-t20-live-latest-cricket-score-and-updates-from-the-sydney-cricket-ground-as-harry-brooks-side-target-series-win)
-- [Argentina move in front vs Scotland at Twickenham LIVE!](https://www.skysports.com/rugby-union/live-blog/12040/13617585/france-vs-south-africa-live-nations-championship-grand-final-updates-latest-scores-team-news-commentary-from-allianz-stadium-twickenham)
+- [Man Utd to boost transfer funds in January to avoid relegation fight](https://www.skysports.com/football/news/12040/13618357/man-utd-transfer-news-united-to-release-funds-in-january-to-help-avoid-relegation-battle-after-disastrous-start-to-season)
+- [Qatar 'confident' in chances over Olympic bid](https://www.skysports.com/watch/video/13618414/qatar-confident-in-chances-over-olympic-bid)
+- [Gary Neville: How Man Utd can improve and what they need in January](https://www.skysports.com/football/news/12040/13618305/gary-neville-how-man-utd-can-improve-under-mauricio-pochettino-struggling-defence-and-january-transfer-window)
 
 ### 🏅 The Guardian Sport
-- [Everton v Liverpool: Premier League – live](https://www.theguardian.com/football/live/2026/nov/29/everton-v-liverpool-premier-league-live)
-- [Michigan’s Chick-fil-A sandwiches go up in smoke after record loss to Ohio State](https://www.theguardian.com/sport/2026/nov/28/michigan-ohio-state-45-0-kyle-whittingham-locker-room-fire)
-- [Manchester United need it to be their darkest hour on the pitch to avoid unthinkable | Jonathan Wilson](https://www.theguardian.com/football/2026/nov/28/manchester-united-mauricio-pochettino-brentford-relegation-threat)
+- [Why Kyle Shanahan is the greatest offensive architect of his era](https://www.theguardian.com/sport/2026/nov/30/why-kyle-shanahan-is-the-greatest-offensive-architect-of-his-era)
+- [Arsenal, Manchester City and the absurd pursuit of referee conspiracies](https://www.theguardian.com/football/2026/nov/30/manchester-city-arsenal-premier-league-refereeing)
+- [Premier League: 10 talking points from the weekend’s action](https://www.theguardian.com/football/2026/nov/30/premier-league-10-talking-points-from-the-weekend-action)
 
 ### 🏈 ESPN
 - Could not fetch ESPN feed: no element found: line 1, column 0
@@ -61,15 +61,15 @@ High 10°C / Low 7°C &nbsp;|&nbsp; Humidity 79%
 ## 📊 Markets
 
 ### ₿ Bitcoin (BTC/USD)
-**$59,605**
-vs yesterday's close: 🟢 ▲ +$274 (+0.46%)
-Trend: ➡️ Flat around 7d MA (-0.8%)
+**$58,792**
+vs yesterday's close: 🔴 ▼ $-1,171 (-1.95%)
+Trend: 📉 Below 7d MA by 1.7%
 
 ### 🇺🇸 S&P 500
-**7,297.5**
-vs previous close: 🟢 ▲ +114.7 (+1.60%)
-Trend: 📈 Above 7d MA by 1.5%
+**7,329.4**
+vs previous close: 🟢 ▲ +31.9 (+0.44%)
+Trend: 📈 Above 7d MA by 1.9%
 
 ---
 
-<sub>Last updated: 2026-11-29 13:57 GMT</sub>
+<sub>Last updated: 2026-11-30 16:35 GMT</sub>
