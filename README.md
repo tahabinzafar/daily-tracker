@@ -4,30 +4,27 @@
 
 ---
 
-## 📅 Monday, 30 November 2026
+## 📅 Tuesday, 01 December 2026
 
 ---
 
 ## 🌤️ London Weather
 
-**12°C** (feels like 8°C) — Patchy rain nearby
-High 12°C / Low 7°C &nbsp;|&nbsp; Humidity 82%
-
-> 🌧️ Cold and wet — layers plus a waterproof.
+Could not fetch weather: HTTP Error 500: Internal Server Error
 
 ---
 
 ## 🗞️ World News
 
 ### 📰 BBC News
-- [Spain's right-wing parties look to form coalition as Sánchez quits Socialist Party over election loss](https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss)
-- [Two men plead guilty to burglary at home of William and Catherine](https://www.bbc.co.uk/news/articles/cqm25l1m7rl5o?at_medium=RSS&at_campaign=rss)
-- [PM says Channel 4 must 'listen carefully' to abuse victims over Huw Edwards film](https://www.bbc.co.uk/news/articles/c9ly4zz6vr22o?at_medium=RSS&at_campaign=rss)
+- [Channel 4 drops Huw Edwards documentary after backlash](https://www.bbc.co.uk/news/articles/cqx2w3nr3jppo?at_medium=RSS&at_campaign=rss)
+- [Why did Channel 4 pull the Huw Edwards doc at the last minute?](https://www.bbc.co.uk/news/videos/cr8948g0xe2no?at_medium=RSS&at_campaign=rss)
+- [Suspicious package investigated at RAF Molesworth](https://www.bbc.co.uk/news/articles/cm3wg78j8qdwo?at_medium=RSS&at_campaign=rss)
 
 ### 🌍 Al Jazeera
-- [Lebanon detains Syrian general wanted over 2013 Ghouta chemical attacks](https://www.aljazeera.com/news/2026/11/30/lebanon-detains-syrian-general-wanted-over-2013-ghouta-chemical-attacks?traffic_source=rss)
-- [Security shake-up in Iran hints at consolidation of power by supreme leader](https://www.aljazeera.com/news/2026/11/30/security-shake-up-in-iran-hint-at-consolidation-of-power-by-supreme-leader?traffic_source=rss)
-- [Are Yemen’s warring parties any closer to peace as they trade attacks?](https://www.aljazeera.com/news/2026/11/30/yemen-warring-parties-closer-peace-trade-strikes?traffic_source=rss)
+- [Yemeni government forces attack Houthi-held territory as battles spread](https://www.aljazeera.com/news/2026/12/1/yemeni-government-forces-attack-houthi-held-territory-as-battles-spread?traffic_source=rss)
+- [Newcastle vs Manchester United: Premier League – teams, prediction, lineups](https://www.aljazeera.com/sports/2026/12/1/newcastle-vs-manchester-united-premier-league-teams?traffic_source=rss)
+- [What would it take for Palestinians to vote before September 2027?](https://www.aljazeera.com/news-analysis/2026/12/1/what-would-it-take-for-palestinians-to-vote-before-september-2027?traffic_source=rss)
 
 ### 🌐 The Guardian
 - [Civilians reportedly killed in wave of covert UAE-US strikes in Somalia](https://www.theguardian.com/global-development/2026/nov/30/somalia-ghost-drone-secret-airstrikes-civilians-killed-us-uae-islamic-state)
@@ -39,37 +36,39 @@ High 12°C / Low 7°C &nbsp;|&nbsp; Humidity 82%
 ## ⚽ Sports
 
 ### 🏟️ BBC Sport
-- [Blatant handball? Foul? Hair pull? - Man City fury in Arsenal draw](https://www.bbc.co.uk/sport/football/articles/c9m2j7nxg8kmo?at_medium=RSS&at_campaign=rss)
-- [Sandpapergate: Can ball-tracking stats tell us what happened and when?](https://www.bbc.co.uk/sport/cricket/articles/cx5y1e4v68l5o?at_medium=RSS&at_campaign=rss)
-- [Ireland's Osborne a doubt for Six Nations start](https://www.bbc.co.uk/sport/rugby-union/articles/cw8083xypdr3o?at_medium=RSS&at_campaign=rss)
+- [Wilcox out, anyone else? What does it mean for Pochettino and Man Utd?](https://www.bbc.co.uk/sport/football/articles/c539gp1vjgk0o?at_medium=RSS&at_campaign=rss)
+- [Have England made most of lengthy World Cup qualification?](https://www.bbc.co.uk/sport/football/articles/ckyvdgp70qllo?at_medium=RSS&at_campaign=rss)
+- [Arsenal 'owed a lot' by VAR - Arteta](https://www.bbc.co.uk/sport/football/articles/cj1dvzpd63zlo?at_medium=RSS&at_campaign=rss)
 
 ### 📺 Sky Sports Football
-- [Man Utd to boost transfer funds in January to avoid relegation fight](https://www.skysports.com/football/news/12040/13618357/man-utd-transfer-news-united-to-release-funds-in-january-to-help-avoid-relegation-battle-after-disastrous-start-to-season)
-- [Qatar 'confident' in chances over Olympic bid](https://www.skysports.com/watch/video/13618414/qatar-confident-in-chances-over-olympic-bid)
-- [Gary Neville: How Man Utd can improve and what they need in January](https://www.skysports.com/football/news/12040/13618305/gary-neville-how-man-utd-can-improve-under-mauricio-pochettino-struggling-defence-and-january-transfer-window)
+- [Dubois and Kabayel could be set for world heavyweight title unification fight](https://www.skysports.com/boxing/news/12040/13618940/daniel-dubois-vs-agit-kabayel-promoter-frank-warren-looking-to-set-world-heavyweight-title-unification-fight)
+- [Coventry move six points clear of drop zone with win over Ipswich](https://www.skysports.com/football/coventry-city-vs-ipswich-town/report/559568)
+- [Brentford latest: Wilson ruled out of Arsenal game](https://www.skysports.com/football/live-blog/12040/13279280/brentford-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights)
 
 ### 🏅 The Guardian Sport
-- [Why Kyle Shanahan is the greatest offensive architect of his era](https://www.theguardian.com/sport/2026/nov/30/why-kyle-shanahan-is-the-greatest-offensive-architect-of-his-era)
-- [Arsenal, Manchester City and the absurd pursuit of referee conspiracies](https://www.theguardian.com/football/2026/nov/30/manchester-city-arsenal-premier-league-refereeing)
-- [Premier League: 10 talking points from the weekend’s action](https://www.theguardian.com/football/2026/nov/30/premier-league-10-talking-points-from-the-weekend-action)
+- [Deshaun Watson’s Browns career has been terrible. So has the discussion of his alleged assaults | Melissa Jacobs](https://www.theguardian.com/sport/2026/dec/01/deshaun-watson-nfl-cleveland-browns)
+- [Wilcox the latest fall guy under Ratcliffe as exit exposes cracks at Manchester United  | Jamie Jackson](https://www.theguardian.com/football/2026/dec/01/wilcox-the-latest-fall-guy-under-ratcliffe-as-exit-exposes-cracks-at-manchester-united)
+- [Haloti Ngata: Super Bowl champion died at 42 after apparent heart attack](https://www.theguardian.com/sport/2026/dec/01/haloti-ngata-death-baltimore-ravens-nfl)
 
 ### 🏈 ESPN
-- Could not fetch ESPN feed: no element found: line 1, column 0
+- [Who's on the CFP bubble ahead of committee's penultimate ranking?](https://www.espn.com/college-football/story/_/id/50639024/cfp-playoff-2026-bubble-watch-week-fifth-ranking)
+- [College Football Playoff, bowl projections following Week 13](https://www.espn.com/college-football/story/_/id/50636574/2026-week-13-college-football-playoff-bowl-projections)
+- [Cowboys waive pass rusher Von Miller, NFL's active sacks leader](https://www.espn.com/nfl/story/_/id/50656723/cowboys-waive-pass-rusher-miller-nfl-active-sacks-leader)
 
 ---
 
 ## 📊 Markets
 
 ### ₿ Bitcoin (BTC/USD)
-**$58,792**
-vs yesterday's close: 🔴 ▼ $-1,171 (-1.95%)
-Trend: 📉 Below 7d MA by 1.7%
+**$59,588**
+vs yesterday's close: 🟢 ▲ +$36 (+0.06%)
+Trend: ➡️ Flat around 7d MA (-0.5%)
 
 ### 🇺🇸 S&P 500
-**7,329.4**
-vs previous close: 🟢 ▲ +31.9 (+0.44%)
-Trend: 📈 Above 7d MA by 1.9%
+**7,404.2**
+vs previous close: 🟢 ▲ +59.5 (+0.81%)
+Trend: 📈 Above 7d MA by 2.5%
 
 ---
 
-<sub>Last updated: 2026-11-30 16:35 GMT</sub>
+<sub>Last updated: 2026-12-01 23:28 GMT</sub>
