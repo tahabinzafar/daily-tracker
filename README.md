@@ -4,54 +4,54 @@
 
 ---
 
-## 📅 Friday, 04 December 2026
+## 📅 Saturday, 05 December 2026
 
 ---
 
 ## 🌤️ London Weather
 
-**10°C** (feels like 9°C) — Mist
-High 12°C / Low 8°C &nbsp;|&nbsp; Humidity 96%
+**9°C** (feels like 8°C) — Patchy rain nearby
+High 9°C / Low 8°C &nbsp;|&nbsp; Humidity 89%
 
-> 🧣 Chilly out. A jacket and scarf will do.
+> 🌧️ Cold and wet — layers plus a waterproof.
 
 ---
 
 ## 🗞️ World News
 
 ### 📰 BBC News
-- [Russell Brand lodges appeal after rape and sexual assault convictions](https://www.bbc.co.uk/news/articles/c63egd49k3x5o?at_medium=RSS&at_campaign=rss)
-- [US 'concerned' by reported plans to fund BBC with streaming service fee](https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss)
-- [Bitcoin hits two-year low over AI encryption fears](https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss)
+- [MI6 chief accuses Russia of sabotage, assassinations and cyber attacks](https://www.bbc.co.uk/news/articles/c63rgz4d957qo?at_medium=RSS&at_campaign=rss)
+- [Keep AI under human control or risk extinction, Anthropic investor warns](https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss)
+- [Heart surgeon linked to seven patient deaths sacked by NHS](https://www.bbc.co.uk/news/articles/c6zxvp2z2ndlo?at_medium=RSS&at_campaign=rss)
 
 ### 🌍 Al Jazeera
-- [Mapping 150 ship attacks in Strait of Hormuz and beyond amid Iran-US war](https://www.aljazeera.com/news/2026/12/4/mapping-150-ship-attacks-in-strait-of-hormuz-and-beyond-amid-iran-us-war?traffic_source=rss)
-- [Venezuela’s Rodriguez asks for unity as Edmundo returns from exile](https://www.aljazeera.com/video/newsfeed/2026/12/4/venezuelas-rodriguez-asks-for-unity-as-edmundo-returns-from-exile?traffic_source=rss)
-- [Canadian Museum for Human Rights CEO quits following Nakba exhibit backlash](https://www.aljazeera.com/news/2026/12/4/canadian-museum-for-human-rights-ceo-quits-following-nakba-exhibit-backlash?traffic_source=rss)
+- [Why has Trump granted a posthumous pardon to Billie Holiday?](https://www.aljazeera.com/news/2026/12/5/why-has-trump-granted-a-posthumous-pardon-to-billie-holiday?traffic_source=rss)
+- [Tottenham vs Arsenal: Premier League – teams, prediction, lineups, start](https://www.aljazeera.com/sports/2026/12/5/tottenham-vs-arsenal-premier-league-teams-prediction-lineups-start?traffic_source=rss)
+- [Iran’s influenza outbreak could be deadlier this winter as US siege bites](https://www.aljazeera.com/economy/2026/12/5/irans-influenza-outbreak-could-be-deadlier-this-winter-as-us-siege-bites?traffic_source=rss)
 
 ### 🌐 The Guardian
+- [Arrest of wildlife reserve head sparks debate over conservation in Kenya](https://www.theguardian.com/environment/2026/dec/04/justin-heath-ol-pejeta-conservancy-kenya-arrested-rhino-deaths-aoe)
 - [Detention of Nigerian journalists under cyberstalking law prompts outrage](https://www.theguardian.com/world/2026/dec/03/detention-nigerian-journalists-cyberstalking-law-daniel-ojukwu-fisayo-soyombo)
 - [Voters prepare to drop their marbles in ‘uniquely Gambian’ electoral process](https://www.theguardian.com/world/2026/dec/03/gambia-election-voters-drop-marbles)
-- [Ibrahim Mahama tops annual art power list for second consecutive year](https://www.theguardian.com/artanddesign/2026/dec/03/ibrahim-mahama-tops-annual-art-power-list-for-second-consecutive-year)
 
 ---
 
 ## ⚽ Sports
 
 ### 🏟️ BBC Sport
-- [Missing the Maddison X-factor - tinkerman De Zerbi struggles for Spurs fix](https://www.bbc.co.uk/sport/football/articles/c623jrn9k9gjo?at_medium=RSS&at_campaign=rss)
-- [Liverpool opener included mistake, Pro Ref tells Sunderland](https://www.bbc.co.uk/sport/football/articles/cqd01y7zvdp1o?at_medium=RSS&at_campaign=rss)
-- [A bad month for VAR - but has it actually got worse?](https://www.bbc.co.uk/sport/football/articles/cklyew1d45xjo?at_medium=RSS&at_campaign=rss)
+- [Man Utd fans try to stop team leaving training ground](https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo?at_medium=RSS&at_campaign=rss)
+- [Bare-knuckle boxer dies after collapsing during fight](https://www.bbc.co.uk/sport/articles/cmzx94w3wr1lo?at_medium=RSS&at_campaign=rss)
+- [Bancroft in Test contention despite Cummins issues](https://www.bbc.co.uk/sport/cricket/articles/cwdd1nyl178zo?at_medium=RSS&at_campaign=rss)
 
 ### 📺 Sky Sports Football
-- [Papers: Trio of Man Utd stars heading for Old Trafford exit in January](https://www.skysports.com/football/news/12040/13619688/manchester-united-transfer-news-trio-of-stars-heading-for-old-trafford-exit-in-january-paper-talk)
-- [Spurs miss Maddison in draw with Fulham](https://www.skysports.com/football/tottenham-hotspur-vs-fulham/report/559573)
-- [Spurs 1-1 Fulham highlights & rate the players](https://www.skysports.com/football/tottenham-hotspur-vs-fulham/live/559573)
+- [Abu Dhabi GP: Three-team fight for pole expected as qualifying begins LIVE!](https://www.skysports.com/f1/live-blog/12040/13620185/f1-abu-dhabi-gp-qualifying-and-final-practice-updates-results-stream-and-highlights-from-final-formula-1-round-of-2026-at-yas-marina-circuit)
+- [Protesters block Man Utd team bus departing for Coventry game](https://www.skysports.com/football/news/12040/13620240/man-utd-protesters-stop-team-bus-leaving-carrington-in-effort-to-see-coventry-game-called-off)
+- [Man Utd's game vs Coventry in jeopardy due to fan protests LIVE!](https://www.skysports.com/football/manchester-united-vs-coventry-city/live/559580)
 
 ### 🏅 The Guardian Sport
-- [Kenneth Walker lifts Chiefs past Rams as Justin Tucker makes Kansas City debut](https://www.theguardian.com/sport/2026/dec/03/chiefs-rams-nfl-kenneth-walker-justin-tucker)
-- [Premier League: 10 things to look out for this weekend](https://www.theguardian.com/football/2026/dec/04/premier-league-10-things-to-look-out-for-this-weekend)
-- [Tiger Woods tanks on return as he brings up rear of field at Hero World Challenge](https://www.theguardian.com/sport/2026/dec/03/tiger-woods-return-brings-up-rear-hero-world-challenge-golf)
+- [Chelsea v Liverpool: Premier League – live](https://www.theguardian.com/football/live/2026/dec/05/chelsea-v-liverpool-premier-league-live-score-updates)
+- [Manchester United players blocked from leaving training ground before game](https://www.theguardian.com/football/2026/dec/05/manchester-united-players-blocked-from-leaving-training-ground-before-coventry-game-protest)
+- [PWHL 2026-27 season preview: new teams, old rivals and Olympic gold medalists](https://www.theguardian.com/sport/2026/dec/05/pwhl-2026-27-season-preview-teams-schedule-how-to-watch)
 
 ### 🏈 ESPN
 - Could not fetch ESPN feed: no element found: line 1, column 0
@@ -61,15 +61,15 @@ High 12°C / Low 8°C &nbsp;|&nbsp; Humidity 96%
 ## 📊 Markets
 
 ### ₿ Bitcoin (BTC/USD)
-**$51,733**
-vs yesterday's close: 🔴 ▼ $-1,153 (-2.18%)
-Trend: 📉 Below 7d MA by 9.9%
+**$42,341**
+vs yesterday's close: 🔴 ▼ $-3,024 (-6.67%)
+Trend: 📉 Below 7d MA by 21.7%
 
 ### 🇺🇸 S&P 500
-**7,406.0**
-vs previous close: 🟢 ▲ +4.7 (+0.06%)
-Trend: 📈 Above 7d MA by 1.2%
+**7,297.1**
+vs previous close: 🔴 ▼ -108.9 (-1.47%)
+Trend: ➡️ Flat around 7d MA (-0.5%)
 
 ---
 
-<sub>Last updated: 2026-12-04 05:43 GMT</sub>
+<sub>Last updated: 2026-12-05 14:00 GMT</sub>
