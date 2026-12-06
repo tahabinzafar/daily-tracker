@@ -4,14 +4,14 @@
 
 ---
 
-## 📅 Saturday, 05 December 2026
+## 📅 Sunday, 06 December 2026
 
 ---
 
 ## 🌤️ London Weather
 
 **9°C** (feels like 8°C) — Patchy rain nearby
-High 9°C / Low 8°C &nbsp;|&nbsp; Humidity 89%
+High 9°C / Low 8°C &nbsp;|&nbsp; Humidity 79%
 
 > 🌧️ Cold and wet — layers plus a waterproof.
 
@@ -20,14 +20,14 @@ High 9°C / Low 8°C &nbsp;|&nbsp; Humidity 89%
 ## 🗞️ World News
 
 ### 📰 BBC News
-- [MI6 chief accuses Russia of sabotage, assassinations and cyber attacks](https://www.bbc.co.uk/news/articles/c63rgz4d957qo?at_medium=RSS&at_campaign=rss)
-- [Keep AI under human control or risk extinction, Anthropic investor warns](https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss)
-- [Heart surgeon linked to seven patient deaths sacked by NHS](https://www.bbc.co.uk/news/articles/c6zxvp2z2ndlo?at_medium=RSS&at_campaign=rss)
+- [Criticism grows of potential BBC funding proposal as licence fee decision looms](https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss)
+- [Business secretary warns against laws to slow AI development](https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss)
+- [Two men arrested after girl dies crossing Channel](https://www.bbc.co.uk/news/articles/cqly42yxz4pro?at_medium=RSS&at_campaign=rss)
 
 ### 🌍 Al Jazeera
-- [Why has Trump granted a posthumous pardon to Billie Holiday?](https://www.aljazeera.com/news/2026/12/5/why-has-trump-granted-a-posthumous-pardon-to-billie-holiday?traffic_source=rss)
-- [Tottenham vs Arsenal: Premier League – teams, prediction, lineups, start](https://www.aljazeera.com/sports/2026/12/5/tottenham-vs-arsenal-premier-league-teams-prediction-lineups-start?traffic_source=rss)
-- [Iran’s influenza outbreak could be deadlier this winter as US siege bites](https://www.aljazeera.com/economy/2026/12/5/irans-influenza-outbreak-could-be-deadlier-this-winter-as-us-siege-bites?traffic_source=rss)
+- [Le Pen to meet Meloni: Can Europe’s far right unite?](https://www.aljazeera.com/news/2026/12/6/le-pen-to-meet-meloni-can-europes-far-right-unite?traffic_source=rss)
+- [What brought down the US F-16 over Hormuz: Iran or friendly fire?](https://www.aljazeera.com/news/2026/12/6/what-brought-down-the-us-f-16-over-hormuz-iran-or-friendly-fire?traffic_source=rss)
+- [Tottenham Hotspur vs Arsenal – Premier League](https://www.aljazeera.com/sports/liveblog/2026/12/6/tottenham-hotspur-vs-arsenal-premier-league?traffic_source=rss)
 
 ### 🌐 The Guardian
 - [Arrest of wildlife reserve head sparks debate over conservation in Kenya](https://www.theguardian.com/environment/2026/dec/04/justin-heath-ol-pejeta-conservancy-kenya-arrested-rhino-deaths-aoe)
@@ -39,19 +39,19 @@ High 9°C / Low 8°C &nbsp;|&nbsp; Humidity 89%
 ## ⚽ Sports
 
 ### 🏟️ BBC Sport
-- [Man Utd fans try to stop team leaving training ground](https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo?at_medium=RSS&at_campaign=rss)
-- [Bare-knuckle boxer dies after collapsing during fight](https://www.bbc.co.uk/sport/articles/cmzx94w3wr1lo?at_medium=RSS&at_campaign=rss)
-- [Bancroft in Test contention despite Cummins issues](https://www.bbc.co.uk/sport/cricket/articles/cwdd1nyl178zo?at_medium=RSS&at_campaign=rss)
+- [Glazer 'doesn't blame' fans for frustration, but what next for Man Utd?](https://www.bbc.co.uk/sport/football/articles/cky86l6qynnno?at_medium=RSS&at_campaign=rss)
+- [Why Euro 2028 draw is so complicated - and what it means for the co-hosts](https://www.bbc.co.uk/sport/football/articles/cmx27ewxx1y5o?at_medium=RSS&at_campaign=rss)
+- [McIlroy considers taking break after 2027 Ryder Cup](https://www.bbc.co.uk/sport/golf/articles/cxyvd9zp5eqyo?at_medium=RSS&at_campaign=rss)
 
 ### 📺 Sky Sports Football
-- [Abu Dhabi GP: Three-team fight for pole expected as qualifying begins LIVE!](https://www.skysports.com/f1/live-blog/12040/13620185/f1-abu-dhabi-gp-qualifying-and-final-practice-updates-results-stream-and-highlights-from-final-formula-1-round-of-2026-at-yas-marina-circuit)
-- [Protesters block Man Utd team bus departing for Coventry game](https://www.skysports.com/football/news/12040/13620240/man-utd-protesters-stop-team-bus-leaving-carrington-in-effort-to-see-coventry-game-called-off)
-- [Man Utd's game vs Coventry in jeopardy due to fan protests LIVE!](https://www.skysports.com/football/manchester-united-vs-coventry-city/live/559580)
+- [Premier League releases full judgement behind Man City guilty verdict](https://www.skysports.com/football/news/12040/13620767/premier-league-releases-full-written-reasons-of-man-city-charges-guilty-verdict-judgement)
+- [Man City latest: Club release statement in response to full written reasons](https://www.skysports.com/football/live-blog/12040/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts)
+- [Written reasons of Man City charges guilty verdict published](https://www.skysports.com/football/live-blog/12040/13593363/man-city-charges-latest-live-updates-appeal-news-and-reaction-after-guilty-verdict-from-independent-commission)
 
 ### 🏅 The Guardian Sport
-- [Chelsea v Liverpool: Premier League – live](https://www.theguardian.com/football/live/2026/dec/05/chelsea-v-liverpool-premier-league-live-score-updates)
-- [Manchester United players blocked from leaving training ground before game](https://www.theguardian.com/football/2026/dec/05/manchester-united-players-blocked-from-leaving-training-ground-before-coventry-game-protest)
-- [PWHL 2026-27 season preview: new teams, old rivals and Olympic gold medalists](https://www.theguardian.com/sport/2026/dec/05/pwhl-2026-27-season-preview-teams-schedule-how-to-watch)
+- [Abu Dhabi Grand Prix: Formula One 2026 – live](https://www.theguardian.com/sport/live/2026/dec/06/abu-dhabi-grand-prix-formula-one-2026-live)
+- [Newcastle v Sunderland: Premier League – live](https://www.theguardian.com/football/live/2026/dec/06/newcastle-v-sunderland-premier-league-live)
+- [‘I know he’s watching’: David Benavidez calls out Opetaia after routing Cieślak to unify belts](https://www.theguardian.com/sport/2026/dec/06/david-benavidez-michal-cieslak-cruiserweight-jai-opetaia)
 
 ### 🏈 ESPN
 - Could not fetch ESPN feed: no element found: line 1, column 0
@@ -61,9 +61,9 @@ High 9°C / Low 8°C &nbsp;|&nbsp; Humidity 89%
 ## 📊 Markets
 
 ### ₿ Bitcoin (BTC/USD)
-**$42,341**
-vs yesterday's close: 🔴 ▼ $-3,024 (-6.67%)
-Trend: 📉 Below 7d MA by 21.7%
+**$46,042**
+vs yesterday's close: 🟢 ▲ +$3,000 (+6.97%)
+Trend: 📉 Below 7d MA by 11.8%
 
 ### 🇺🇸 S&P 500
 **7,297.1**
@@ -72,4 +72,4 @@ Trend: ➡️ Flat around 7d MA (-0.5%)
 
 ---
 
-<sub>Last updated: 2026-12-05 14:00 GMT</sub>
+<sub>Last updated: 2026-12-06 14:11 GMT</sub>
