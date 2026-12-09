@@ -4,54 +4,54 @@
 
 ---
 
-## 📅 Tuesday, 08 December 2026
+## 📅 Wednesday, 09 December 2026
 
 ---
 
 ## 🌤️ London Weather
 
-**8°C** (feels like 6°C) — Overcast 
-High 9°C / Low 5°C &nbsp;|&nbsp; Humidity 83%
+**11°C** (feels like 9°C) — Patchy rain nearby
+High 11°C / Low 9°C &nbsp;|&nbsp; Humidity 88%
 
-> 🧣 Chilly out. A jacket and scarf will do.
+> 🌧️ Cold and wet — layers plus a waterproof.
 
 ---
 
 ## 🗞️ World News
 
 ### 📰 BBC News
-- [I was 14. How could the man accused of raping me argue successfully I consented to sex?](https://www.bbc.co.uk/news/articles/cmlyex4p7v3lo?at_medium=RSS&at_campaign=rss)
-- [Thousands involved in online drug rape networks, says National Crime Agency](https://www.bbc.co.uk/news/articles/cr782q6jv0w0o?at_medium=RSS&at_campaign=rss)
-- [Far right takes power in German state for first time since World War Two](https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss)
+- [Authorities warn adding BBC levy to council tax could see non-payment rise](https://www.bbc.co.uk/news/articles/cwlympel47pjo?at_medium=RSS&at_campaign=rss)
+- [Andrew Tate charged in UK with sexual activity with a child](https://www.bbc.co.uk/news/articles/c6jeqpj7zvwjo?at_medium=RSS&at_campaign=rss)
+- [Businesses told to patch systems over vulnerability in Microsoft software](https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss)
 
 ### 🌍 Al Jazeera
-- [Why is the US lifting sanctions on some of Iran’s ‘shadow’ fleet?](https://www.aljazeera.com/news/2026/12/8/why-is-the-us-lifting-sanctions-on-some-of-irans-shadow-fleet?traffic_source=rss)
-- [US congressman backtracks on calling Israel’s war in Gaza a ‘genocide’](https://www.aljazeera.com/news/2026/12/8/us-congressman-backtracks-on-calling-israels-war-in-gaza-a-genocide?traffic_source=rss)
-- [37-year-old man dies after stabbing on Bronx subway](https://www.aljazeera.com/video/newsfeed/2026/12/8/37-year-old-man-dies-after-stabbing-on-bronx-subway?traffic_source=rss)
+- [Muslim activist sues Elon Musk’s xAI over deepfakes removing hijab](https://www.aljazeera.com/video/newsfeed/2026/12/9/muslim-activist-sues-elon-musks-xai-over-deepfakes-removing-hijab?traffic_source=rss)
+- [Manosphere influencer Andrew Tate faces four new sex-offence charges](https://www.aljazeera.com/news/2026/12/9/manosphere-influencer-andrew-tate-faces-4-new-counts-of-sex-offence-charges?traffic_source=rss)
+- [Thunderstorm leaves 11 dead and 800,000 without drinking water in Paraguay](https://www.aljazeera.com/news/2026/12/9/thunderstorm-leaves-11-dead-and-800000-without-drinking-water-in-paraguay?traffic_source=rss)
 
 ### 🌐 The Guardian
-- [Husband named as suspect in death of Ethiopian athlete Firehiwot Gesese](https://www.theguardian.com/world/2026/dec/08/husband-named-as-suspect-in-death-of-ethiopian-athlete-firehiwot-gesese)
-- [‘My goal is to get to Saudi Arabia’: the east Africans trapped in Yemen](https://www.theguardian.com/world/2026/dec/08/my-goal-is-to-get-to-saudi-arabia-the-east-africans-trapped-in-yemen)
-- [Arrest of wildlife reserve head sparks debate over conservation in Kenya](https://www.theguardian.com/environment/2026/dec/04/justin-heath-ol-pejeta-conservancy-kenya-arrested-rhino-deaths-aoe)
+- [Oldest known case of elephant butchery 2.6m years ago discovered in Ethiopia](https://www.theguardian.com/science/2026/dec/09/oldest-known-case-elephant-butchery-26m-years-ago-ethiopia-afar)
+- [Experts alarmed over Harvard manager’s ‘propaganda’ role for Rwanda-backed rebel movement](https://www.theguardian.com/education/2026/dec/09/harvard-administrator-propaganda-rebel-group-m23)
+- [Former premier calls on world to prevent Sudan becoming failed state ‘worse than Somalia’](https://www.theguardian.com/global-development/2026/dec/09/abdalla-hamdok-sudan-war-failed-state-worse-than-somalia-terrorism-refugees)
 
 ---
 
 ## ⚽ Sports
 
 ### 🏟️ BBC Sport
-- [Pochettino's attacking tactics need time but early signs impressive](https://www.bbc.co.uk/sport/football/articles/cwj3k78d4pepo?at_medium=RSS&at_campaign=rss)
-- [Fury wary of flu but predicts 'early night' against Joshua](https://www.bbc.co.uk/sport/boxing/articles/cjn50pww5qvzo?at_medium=RSS&at_campaign=rss)
-- [Ethiopian athlete Gesese killed and body hidden under bed](https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss)
+- [Decade of acrimony spills out at chaotic Fury-AJ news conference](https://www.bbc.co.uk/sport/boxing/articles/cq39g23vx3d8o?at_medium=RSS&at_campaign=rss)
+- [Norwich City boss Clement diagnosed with cancer](https://www.bbc.co.uk/sport/football/articles/cm8x0wn0pp0qo?at_medium=RSS&at_campaign=rss)
+- [The 'Scottish Messi' on verge of leading team to MLS Cup final](https://www.bbc.co.uk/sport/football/articles/ckz6q276lz3eo?at_medium=RSS&at_campaign=rss)
 
 ### 📺 Sky Sports Football
-- [Teen prodigy Baysal responds to Littler after deciding to play for Turkey](https://www.skysports.com/darts/news/12040/13621499/kaya-baysal-says-luke-littler-is-entitled-to-his-opinion-after-deciding-to-represent-turkey-at-the-world-darts-championship)
-- [History maker! Loughnane breaks Flat record for most wins in a calendar year](https://www.skysports.com/watch/video/13621570/history-maker-loughnane-breaks-flat-record-for-most-wins-in-a-calendar-year)
-- [He's done it! Loughnane makes history at Southwell](https://www.skysports.com/racing/news/12040/13621581/billy-loughnane-makes-history-at-southwell-breaking-sir-gordon-richards-record-for-most-wins-in-a-calendar-year)
+- ['A lot of gaming going on' - Villeneuve sees Hamilton advantage over Leclerc](https://www.skysports.com/f1/news/12040/13621861/lewis-hamilton-charles-leclercs-rivalry-at-ferrari-discussed-by-jacques-villeneuve-in-verdict-on-teams-2026-season)
+- [Fury wins coin toss to decide ringwalk order in Joshua fight](https://www.skysports.com/boxing/news/12040/13622003/fury-vs-joshua-tyson-fury-wins-coin-toss-to-make-second-ringwalk-for-all-british-heavyweight-clash-against-anthony-joshua)
+- [Arsenal vs Real Madrid build-up LIVE!](https://www.skysports.com/football/arsenal-vs-real-madrid/live/577696)
 
 ### 🏅 The Guardian Sport
-- [Charbonnet scores twice as Seahawks rout hapless Cowboys to tie for NFC wildcard spot](https://www.theguardian.com/sport/2026/dec/07/seahawks-cowboys-zach-charbonnet-dak-prescott-nfl)
-- [Fury v Joshua: Award-winning boxing writer Donald McRae is answering your questions – live](https://www.theguardian.com/sport/live/2026/dec/07/fury-v-joshua-put-your-questions-to-award-winning-boxing-writer-donald-mcrae)
-- [Gukesh’s victory overshadowed by accusations of racist comments in Spanish broadcast](https://www.theguardian.com/sport/2026/dec/08/chess-com-racism-gukesh-sindarov-world-chess-championship)
+- [The Anti-Sports Personality of the Year awards 2026](https://www.theguardian.com/sport/2026/dec/09/the-anti-sports-personality-of-the-year-awards-2026)
+- [Norwich head coach Philippe Clement diagnosed with pancreatic cancer](https://www.theguardian.com/football/2026/dec/09/norwich-head-coach-philippe-clement-diagnosed-with-pancreatic-cancer)
+- [Fifa will order countries to pass on at least 30% of Women’s World Cup prize fund to players](https://www.theguardian.com/football/2026/dec/09/fifa-will-order-countries-to-pass-on-at-least-30-of-womens-world-cup-prize-fund-to-players)
 
 ### 🏈 ESPN
 - Could not fetch ESPN feed: no element found: line 1, column 0
@@ -61,15 +61,15 @@ High 9°C / Low 5°C &nbsp;|&nbsp; Humidity 83%
 ## 📊 Markets
 
 ### ₿ Bitcoin (BTC/USD)
-**$46,377**
-vs yesterday's close: 🔴 ▼ $-1,041 (-2.20%)
-Trend: 📉 Below 7d MA by 4.6%
+**$50,753**
+vs yesterday's close: 🟢 ▲ +$3,453 (+7.30%)
+Trend: 📈 Above 7d MA by 6.6%
 
 ### 🇺🇸 S&P 500
-**7,214.5**
-vs previous close: 🔴 ▼ -8.0 (-0.11%)
-Trend: 📉 Below 7d MA by 1.5%
+**7,245.4**
+vs previous close: 🔴 ▼ -11.7 (-0.16%)
+Trend: 📉 Below 7d MA by 1.0%
 
 ---
 
-<sub>Last updated: 2026-12-08 16:13 GMT</sub>
+<sub>Last updated: 2026-12-09 18:41 GMT</sub>
