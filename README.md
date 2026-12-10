@@ -4,14 +4,14 @@
 
 ---
 
-## 📅 Wednesday, 09 December 2026
+## 📅 Thursday, 10 December 2026
 
 ---
 
 ## 🌤️ London Weather
 
-**11°C** (feels like 9°C) — Patchy rain nearby
-High 11°C / Low 9°C &nbsp;|&nbsp; Humidity 88%
+**10°C** (feels like 7°C) — Patchy rain nearby
+High 12°C / Low 9°C &nbsp;|&nbsp; Humidity 78%
 
 > 🌧️ Cold and wet — layers plus a waterproof.
 
@@ -20,38 +20,38 @@ High 11°C / Low 9°C &nbsp;|&nbsp; Humidity 88%
 ## 🗞️ World News
 
 ### 📰 BBC News
-- [Authorities warn adding BBC levy to council tax could see non-payment rise](https://www.bbc.co.uk/news/articles/cwlympel47pjo?at_medium=RSS&at_campaign=rss)
-- [Andrew Tate charged in UK with sexual activity with a child](https://www.bbc.co.uk/news/articles/c6jeqpj7zvwjo?at_medium=RSS&at_campaign=rss)
-- [Businesses told to patch systems over vulnerability in Microsoft software](https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss)
+- [TV presenter Eamonn Holmes dies aged 67](https://www.bbc.co.uk/news/articles/cy74l0vgjz4o?at_medium=RSS&at_campaign=rss)
+- [Watch: Moments from a broadcasting careeer spanning decades](https://www.bbc.co.uk/news/videos/cmr4g7eq1qzdo?at_medium=RSS&at_campaign=rss)
+- [Eritrean nationals blocked from visiting UK after row over migrant returns](https://www.bbc.co.uk/news/articles/cw772ynrdl03o?at_medium=RSS&at_campaign=rss)
 
 ### 🌍 Al Jazeera
-- [Muslim activist sues Elon Musk’s xAI over deepfakes removing hijab](https://www.aljazeera.com/video/newsfeed/2026/12/9/muslim-activist-sues-elon-musks-xai-over-deepfakes-removing-hijab?traffic_source=rss)
-- [Manosphere influencer Andrew Tate faces four new sex-offence charges](https://www.aljazeera.com/news/2026/12/9/manosphere-influencer-andrew-tate-faces-4-new-counts-of-sex-offence-charges?traffic_source=rss)
-- [Thunderstorm leaves 11 dead and 800,000 without drinking water in Paraguay](https://www.aljazeera.com/news/2026/12/9/thunderstorm-leaves-11-dead-and-800000-without-drinking-water-in-paraguay?traffic_source=rss)
+- [Women in Yemen face growing hardship as war rages on](https://www.aljazeera.com/video/newsfeed/2026/12/10/women-in-yemen-face-growing-hardship-as-war-rages-on?traffic_source=rss)
+- [Palestinian teenager buried after Israel returns body held for a year](https://www.aljazeera.com/video/newsfeed/2026/12/10/10-12-sv-palestinian-teenager-body-returned-israel-west-bank?traffic_source=rss)
+- [UK considers extending BBC licence fee to streaming-only viewers](https://www.aljazeera.com/video/newsfeed/2026/12/10/uk-considers-extending-bbc-licence-fee-to-streaming-only-viewers?traffic_source=rss)
 
 ### 🌐 The Guardian
-- [Oldest known case of elephant butchery 2.6m years ago discovered in Ethiopia](https://www.theguardian.com/science/2026/dec/09/oldest-known-case-elephant-butchery-26m-years-ago-ethiopia-afar)
-- [Experts alarmed over Harvard manager’s ‘propaganda’ role for Rwanda-backed rebel movement](https://www.theguardian.com/education/2026/dec/09/harvard-administrator-propaganda-rebel-group-m23)
-- [Former premier calls on world to prevent Sudan becoming failed state ‘worse than Somalia’](https://www.theguardian.com/global-development/2026/dec/09/abdalla-hamdok-sudan-war-failed-state-worse-than-somalia-terrorism-refugees)
+- [Home Office bans all Eritreans from visiting UK in unprecedented move](https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits)
+- [Weaponisation of hunger in Sudan war is ‘affront to humanity’, says UK minister](https://www.theguardian.com/world/2026/dec/10/starvation-used-as-a-weapon-of-war-in-sudan-investigators)
+- [Top retailers sold real ostrich feathers labelled as fake, investigation finds](https://www.theguardian.com/environment/2026/dec/10/top-retailers-sold-real-ostrich-feathers-labelled-as-fake-investigation-finds)
 
 ---
 
 ## ⚽ Sports
 
 ### 🏟️ BBC Sport
-- [Decade of acrimony spills out at chaotic Fury-AJ news conference](https://www.bbc.co.uk/sport/boxing/articles/cq39g23vx3d8o?at_medium=RSS&at_campaign=rss)
-- [Norwich City boss Clement diagnosed with cancer](https://www.bbc.co.uk/sport/football/articles/cm8x0wn0pp0qo?at_medium=RSS&at_campaign=rss)
-- [The 'Scottish Messi' on verge of leading team to MLS Cup final](https://www.bbc.co.uk/sport/football/articles/ckz6q276lz3eo?at_medium=RSS&at_campaign=rss)
+- [Fired-up Fury refuses to shake Joshua's hand at weigh-in](https://www.bbc.co.uk/sport/boxing/articles/cmx20j718vqyo?at_medium=RSS&at_campaign=rss)
+- [McLaren to use new footage in £7.7m appeal](https://www.bbc.co.uk/sport/formula1/articles/c68082p21rzdo?at_medium=RSS&at_campaign=rss)
+- [England told to stay vigilant after armed robbery near hotel](https://www.bbc.co.uk/sport/cricket/articles/c94gnykyzj2xo?at_medium=RSS&at_campaign=rss)
 
 ### 📺 Sky Sports Football
-- ['A lot of gaming going on' - Villeneuve sees Hamilton advantage over Leclerc](https://www.skysports.com/f1/news/12040/13621861/lewis-hamilton-charles-leclercs-rivalry-at-ferrari-discussed-by-jacques-villeneuve-in-verdict-on-teams-2026-season)
-- [Fury wins coin toss to decide ringwalk order in Joshua fight](https://www.skysports.com/boxing/news/12040/13622003/fury-vs-joshua-tyson-fury-wins-coin-toss-to-make-second-ringwalk-for-all-british-heavyweight-clash-against-anthony-joshua)
-- [Arsenal vs Real Madrid build-up LIVE!](https://www.skysports.com/football/arsenal-vs-real-madrid/live/577696)
+- [Everton latest: Norgaard undergoes surgery](https://www.skysports.com/football/live-blog/12040/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights)
+- [PUMPED UP Fury tries to antagonise AJ at final face-off!](https://www.skysports.com/watch/video/13622471/pumped-up-tyson-fury-tries-to-antagonise-aj-at-final-face-off)
+- [PL Predictions: How will your team fare this weekend?](https://www.skysports.com/football/news/12040/13621754/premier-league-predictions-jones-knows-best-bets-manchester-city-vs-chelsea-arsenal-vs-bournemouth-and-more)
 
 ### 🏅 The Guardian Sport
-- [The Anti-Sports Personality of the Year awards 2026](https://www.theguardian.com/sport/2026/dec/09/the-anti-sports-personality-of-the-year-awards-2026)
-- [Norwich head coach Philippe Clement diagnosed with pancreatic cancer](https://www.theguardian.com/football/2026/dec/09/norwich-head-coach-philippe-clement-diagnosed-with-pancreatic-cancer)
-- [Fifa will order countries to pass on at least 30% of Women’s World Cup prize fund to players](https://www.theguardian.com/football/2026/dec/09/fifa-will-order-countries-to-pass-on-at-least-30-of-womens-world-cup-prize-fund-to-players)
+- [Javokhir Sindarov dethrones Gukesh Dommaraju to win world chess championship](https://www.theguardian.com/sport/2026/dec/10/javokhir-sindarov-gukesh-world-chess-championship-game-13-draw)
+- [Trevor Lawrence: from The Prince Who Was Promised to The Guy Who Is Pretty Good](https://www.theguardian.com/sport/2026/dec/10/trevor-lawrence-jacksonville-jaguars-quarterback-nfl)
+- [Fifa peace prize will not be awarded this year with future uncertain after Trump backlash](https://www.theguardian.com/football/2026/dec/10/fifa-peace-prize-will-not-be-awarded-this-year-with-future-uncertain-after-trump-backlash)
 
 ### 🏈 ESPN
 - Could not fetch ESPN feed: no element found: line 1, column 0
@@ -61,15 +61,15 @@ High 11°C / Low 9°C &nbsp;|&nbsp; Humidity 88%
 ## 📊 Markets
 
 ### ₿ Bitcoin (BTC/USD)
-**$50,753**
-vs yesterday's close: 🟢 ▲ +$3,453 (+7.30%)
-Trend: 📈 Above 7d MA by 6.6%
+**$47,476**
+vs yesterday's close: 🔴 ▼ $-2,949 (-5.85%)
+Trend: 📈 Above 7d MA by 1.5%
 
 ### 🇺🇸 S&P 500
-**7,245.4**
-vs previous close: 🔴 ▼ -11.7 (-0.16%)
-Trend: 📉 Below 7d MA by 1.0%
+**7,065.3**
+vs previous close: 🔴 ▼ -192.7 (-2.66%)
+Trend: 📉 Below 7d MA by 2.8%
 
 ---
 
-<sub>Last updated: 2026-12-09 18:41 GMT</sub>
+<sub>Last updated: 2026-12-10 20:35 GMT</sub>
