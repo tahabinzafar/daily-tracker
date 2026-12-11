@@ -4,54 +4,54 @@
 
 ---
 
-## 📅 Thursday, 10 December 2026
+## 📅 Friday, 11 December 2026
 
 ---
 
 ## 🌤️ London Weather
 
-**10°C** (feels like 7°C) — Patchy rain nearby
-High 12°C / Low 9°C &nbsp;|&nbsp; Humidity 78%
+**3°C** (feels like 0°C) — Clear 
+High 9°C / Low 2°C &nbsp;|&nbsp; Humidity 77%
 
-> 🌧️ Cold and wet — layers plus a waterproof.
+> 🧥 Heavy coat weather. Don't leave without one.
 
 ---
 
 ## 🗞️ World News
 
 ### 📰 BBC News
-- [TV presenter Eamonn Holmes dies aged 67](https://www.bbc.co.uk/news/articles/cy74l0vgjz4o?at_medium=RSS&at_campaign=rss)
-- [Watch: Moments from a broadcasting careeer spanning decades](https://www.bbc.co.uk/news/videos/cmr4g7eq1qzdo?at_medium=RSS&at_campaign=rss)
-- [Eritrean nationals blocked from visiting UK after row over migrant returns](https://www.bbc.co.uk/news/articles/cw772ynrdl03o?at_medium=RSS&at_campaign=rss)
+- [Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires](https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss)
+- [Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine](https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss)
+- [Harry, Meghan and ex-PMs' passports appear to have been exposed in breach](https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss)
 
 ### 🌍 Al Jazeera
-- [Women in Yemen face growing hardship as war rages on](https://www.aljazeera.com/video/newsfeed/2026/12/10/women-in-yemen-face-growing-hardship-as-war-rages-on?traffic_source=rss)
-- [Palestinian teenager buried after Israel returns body held for a year](https://www.aljazeera.com/video/newsfeed/2026/12/10/10-12-sv-palestinian-teenager-body-returned-israel-west-bank?traffic_source=rss)
-- [UK considers extending BBC licence fee to streaming-only viewers](https://www.aljazeera.com/video/newsfeed/2026/12/10/uk-considers-extending-bbc-licence-fee-to-streaming-only-viewers?traffic_source=rss)
+- [Mamdani welcomes Netanyahu’s exit, calls for end to Gaza genocide](https://www.aljazeera.com/video/newsfeed/2026/12/11/11-12-clip-mamdani-netanyahu-israel-gaza?traffic_source=rss)
+- [Why India’s Modi visit to Canada is dividing the diaspora](https://www.aljazeera.com/news/2026/12/11/why-indias-modi-visit-to-canada-is-dividing-the-diaspora?traffic_source=rss)
+- [Netflix wins US broadcasting rights for men’s World Cup as Fox loses deal](https://www.aljazeera.com/sports/2026/12/11/netflix-wins-us-broadcasting-rights-for-world-cup-as-fox-loses-deal?traffic_source=rss)
 
 ### 🌐 The Guardian
+- [Eritrea condemns UK’s visa ban after clash over migrant returns](https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns)
 - [Home Office bans all Eritreans from visiting UK in unprecedented move](https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits)
 - [Weaponisation of hunger in Sudan war is ‘affront to humanity’, says UK minister](https://www.theguardian.com/world/2026/dec/10/starvation-used-as-a-weapon-of-war-in-sudan-investigators)
-- [Top retailers sold real ostrich feathers labelled as fake, investigation finds](https://www.theguardian.com/environment/2026/dec/10/top-retailers-sold-real-ostrich-feathers-labelled-as-fake-investigation-finds)
 
 ---
 
 ## ⚽ Sports
 
 ### 🏟️ BBC Sport
-- [Fired-up Fury refuses to shake Joshua's hand at weigh-in](https://www.bbc.co.uk/sport/boxing/articles/cmx20j718vqyo?at_medium=RSS&at_campaign=rss)
-- [McLaren to use new footage in £7.7m appeal](https://www.bbc.co.uk/sport/formula1/articles/c68082p21rzdo?at_medium=RSS&at_campaign=rss)
-- [England told to stay vigilant after armed robbery near hotel](https://www.bbc.co.uk/sport/cricket/articles/c94gnykyzj2xo?at_medium=RSS&at_campaign=rss)
+- [What time are the ringwalks? All you need to know about Fury v Joshua](https://www.bbc.co.uk/sport/boxing/articles/c83vg55exrgxo?at_medium=RSS&at_campaign=rss)
+- [England drawn with Colombia for 2027 Women's World Cup](https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo?at_medium=RSS&at_campaign=rss)
+- [When the world stopped for Cardiff's first Battle of Britain](https://www.bbc.co.uk/sport/boxing/articles/ckn9041w0q0wo?at_medium=RSS&at_campaign=rss)
 
 ### 📺 Sky Sports Football
-- [Everton latest: Norgaard undergoes surgery](https://www.skysports.com/football/live-blog/12040/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights)
-- [PUMPED UP Fury tries to antagonise AJ at final face-off!](https://www.skysports.com/watch/video/13622471/pumped-up-tyson-fury-tries-to-antagonise-aj-at-final-face-off)
-- [PL Predictions: How will your team fare this weekend?](https://www.skysports.com/football/news/12040/13621754/premier-league-predictions-jones-knows-best-bets-manchester-city-vs-chelsea-arsenal-vs-bournemouth-and-more)
+- [Wrexham searching for way back in at Bolton LIVE!](https://www.skysports.com/football/bolton-wanderers-vs-wrexham/live/560739)
+- [England learn Women's World Cup opponents as Rep of Ireland grouped with USA](https://www.skysports.com/football/news/12040/13622718/womens-world-cup-2027-draw-england-to-face-denmark-colombia-and-morocco-as-republic-of-ireland-face-usa-sweden-and-philippines)
+- [Fury vs Joshua LIVE! Ringwalk times released](https://www.skysports.com/boxing/live-blog/12040/13622766/tyson-fury-vs-anthony-joshua-live-heavyweight-mega-fight-updates-results-video-and-highlights-from-principality-stadium)
 
 ### 🏅 The Guardian Sport
-- [Javokhir Sindarov dethrones Gukesh Dommaraju to win world chess championship](https://www.theguardian.com/sport/2026/dec/10/javokhir-sindarov-gukesh-world-chess-championship-game-13-draw)
-- [Trevor Lawrence: from The Prince Who Was Promised to The Guy Who Is Pretty Good](https://www.theguardian.com/sport/2026/dec/10/trevor-lawrence-jacksonville-jaguars-quarterback-nfl)
-- [Fifa peace prize will not be awarded this year with future uncertain after Trump backlash](https://www.theguardian.com/football/2026/dec/10/fifa-peace-prize-will-not-be-awarded-this-year-with-future-uncertain-after-trump-backlash)
+- [Women’s World Cup 2027 draw: USWNT to face Sweden, Republic of Ireland and Philippines in group stage](https://www.theguardian.com/football/2026/dec/11/womens-world-cup-2027-draw-uswnt)
+- [Netflix wins exclusive US broadcast rights for 2030 and 2034 World Cups](https://www.theguardian.com/football/2026/dec/11/netflix-wins-exclusive-us-broadcast-rights-for-2030-and-2034-world-cups)
+- [Fury or Joshua? Seven boxing experts predict winner of long-awaited bout](https://www.theguardian.com/sport/2026/dec/11/tyson-fury-anthony-joshua-seven-boxing-experts-predict-winner)
 
 ### 🏈 ESPN
 - Could not fetch ESPN feed: no element found: line 1, column 0
@@ -61,15 +61,15 @@ High 12°C / Low 9°C &nbsp;|&nbsp; Humidity 78%
 ## 📊 Markets
 
 ### ₿ Bitcoin (BTC/USD)
-**$47,476**
-vs yesterday's close: 🔴 ▼ $-2,949 (-5.85%)
-Trend: 📈 Above 7d MA by 1.5%
+**$46,645**
+vs yesterday's close: 🔴 ▼ $-255 (-0.54%)
+Trend: ➡️ Flat around 7d MA (-0.5%)
 
 ### 🇺🇸 S&P 500
-**7,065.3**
-vs previous close: 🔴 ▼ -192.7 (-2.66%)
-Trend: 📉 Below 7d MA by 2.8%
+**7,066.2**
+vs previous close: 🟢 ▲ +19.6 (+0.28%)
+Trend: 📉 Below 7d MA by 2.2%
 
 ---
 
-<sub>Last updated: 2026-12-10 20:35 GMT</sub>
+<sub>Last updated: 2026-12-11 21:43 GMT</sub>
