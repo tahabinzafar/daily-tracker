@@ -4,14 +4,14 @@
 
 ---
 
-## 📅 Sunday, 13 December 2026
+## 📅 Monday, 14 December 2026
 
 ---
 
 ## 🌤️ London Weather
 
-**8°C** (feels like 6°C) — Overcast 
-High 10°C / Low 6°C &nbsp;|&nbsp; Humidity 86%
+**11°C** (feels like 9°C) — Overcast 
+High 12°C / Low 8°C &nbsp;|&nbsp; Humidity 87%
 
 > 🧣 Chilly out. A jacket and scarf will do.
 
@@ -20,56 +20,58 @@ High 10°C / Low 6°C &nbsp;|&nbsp; Humidity 86%
 ## 🗞️ World News
 
 ### 📰 BBC News
-- [Widespread damage seen in town of Baric after factory explosion](https://www.bbc.co.uk/news/videos/crz9dzpv5d8qo?at_medium=RSS&at_campaign=rss)
-- [Kane wins BBC Sports Personality of the Year 2026](https://www.bbc.co.uk/sport/football/articles/cwg7lm9924kyo?at_medium=RSS&at_campaign=rss)
-- [Buckingham Palace issued warning over Andrew bankers’ North Korea links](https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss)
+- ['We've lived the same stories,' Gisèle Pelicot tells Joanne Young as they meet for the first time](https://www.bbc.co.uk/news/articles/cqrkgv6787k1o?at_medium=RSS&at_campaign=rss)
+- [A hug, tears and a message of hope - watch Joanne Young and Gisèle Pelicot's emotional encounter](https://www.bbc.co.uk/news/videos/cwm25r0z41nyo?at_medium=RSS&at_campaign=rss)
+- [Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'](https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss)
 
 ### 🌍 Al Jazeera
-- [Aid pours in for survivors of Serbia’s deadly factory blasts](https://www.aljazeera.com/video/newsfeed/2026/12/13/aid-pours-in-for-survivors-of-serbias-deadly-factory-blasts?traffic_source=rss)
-- [Republicans win final two seats in US Congress](https://www.aljazeera.com/video/newsfeed/2026/12/13/republicans-win-final-two-seats-in-us-congress?traffic_source=rss)
-- [Somalia relaunches national airline after 35-year absence from the skies](https://www.aljazeera.com/news/2026/12/13/somalia-relaunches-national-airline-after-35-year-absence-from-the-skies?traffic_source=rss)
+- [Lebanon judge acts on Beirut port blast: Who could be held responsible?](https://www.aljazeera.com/news/2026/12/14/lebanon-judge-acts-on-beirut-port-blast-who-could-be-held-responsible?traffic_source=rss)
+- [EU’s Kallas headed to Israel for talks with new gov’t on potential reset](https://www.aljazeera.com/news/2026/12/14/eus-kallas-headed-to-israel-for-talks-with-new-govt-on-potential-reset?traffic_source=rss)
+- [How do the Houthis keep attacking Saudi Arabia?](https://www.aljazeera.com/video/newsfeed/2026/12/14/how-do-the-houthis-keep-attacking-saudi-arabia?traffic_source=rss)
 
 ### 🌐 The Guardian
-- [Eritrea condemns UK’s visa ban after clash over migrant returns](https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns)
-- [Home Office bans all Eritreans from visiting UK in unprecedented move](https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits)
-- [Weaponisation of hunger in Sudan war is ‘affront to humanity’, says UK minister](https://www.theguardian.com/world/2026/dec/10/starvation-used-as-a-weapon-of-war-in-sudan-investigators)
+- [Goons for hire: gangs using TikTok to advertise services to Kenyan politicians](https://www.theguardian.com/world/2026/dec/14/violent-political-gangs-in-kenya-use-tiktok-to-advertise-their-services)
+- [Somalia’s national airline takes off again 35 years after outbreak of civil war](https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu)
+- [Human rights must not be afterthought in dealings with Gulf states, EU told](https://www.theguardian.com/world/2026/dec/14/human-rights-must-not-be-afterthought-in-dealings-with-gulf-states-eu-told)
 
 ---
 
 ## ⚽ Sports
 
 ### 🏟️ BBC Sport
-- [Kane wins BBC Sports Personality of the Year 2026](https://www.bbc.co.uk/sport/football/articles/cwg7lm9924kyo?at_medium=RSS&at_campaign=rss)
-- [Title feels like a formality for Arsenal side yet to hit top gear](https://www.bbc.co.uk/sport/football/articles/cmqlqwd3lp3go?at_medium=RSS&at_campaign=rss)
-- [Wife's tip sparks Scutt fightback & Dekker downs Dobey](https://www.bbc.co.uk/sport/darts/articles/c6grevyvjjn4o?at_medium=RSS&at_campaign=rss)
+- [How Man Utd defence has got worse - and a dilemma for January](https://www.bbc.co.uk/sport/football/articles/crjwj515151yo?at_medium=RSS&at_campaign=rss)
+- [Fury does not need to fight anymore - Warren](https://www.bbc.co.uk/sport/boxing/articles/cwr7gdk553g5o?at_medium=RSS&at_campaign=rss)
+- [Vasseur resigns as Ferrari team boss after difficult season](https://www.bbc.co.uk/sport/formula1/articles/c6lywezvrrn8o?at_medium=RSS&at_campaign=rss)
 
 ### 📺 Sky Sports Football
-- [Euro latest: Lazio win Rome derby, Torino hold Inter, Bayern lose at Hoffenheim](https://www.skysports.com/football/live-blog/12040/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more)
-- [Jackson scores hat-trick as Villa hit Coventry for six](https://www.skysports.com/football/coventry-city-vs-aston-villa/report/559586)
-- [Kerjota scores twice as Hearts beat Motherwell ahead of big week](https://www.skysports.com/football/hearts-vs-motherwell/report/558438)
+- [Brundle: Hamilton and Leclerc will be shocked Vasseur has gone](https://www.skysports.com/f1/news/12040/13623926/fred-vasseur-lewis-hamilton-and-charles-leclerc-will-be-shocked-by-ferrari-team-principals-sudden-exit-says-martin-brundle)
+- [Carra: Man Utd must stop trying to play like a top team away from home](https://www.skysports.com/football/news/12040/13623900/manchester-united-have-got-to-stop-playing-like-a-top-team-away-from-home-and-need-to-play-like-a-relegation-side-says-jamie-carragher)
+- [Palace latest: Eagles open to ending Guessand’s loan from Villa](https://www.skysports.com/football/live-blog/12040/13279298/crystal-palace-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights)
 
 ### 🏅 The Guardian Sport
-- [Crystal Palace v Manchester United: Premier League – live](https://www.theguardian.com/football/live/2026/dec/13/crystal-palace-v-manchester-united-premier-league-live)
-- [NFL week 14: Bengals v Chiefs, Lions v Titans, and more – live](https://www.theguardian.com/sport/live/2026/dec/13/nfl-week-14-bengals-v-chiefs-lions-v-titans-and-more-live)
-- [Aston Martin F1 staff quit over deal with Israeli military drone maker Ondas](https://www.theguardian.com/sport/2026/dec/13/aston-martin-f1-staff-quit-israeli-military-drone-maker-ondas)
+- [Hull City v Tottenham: Premier League – live](https://www.theguardian.com/football/live/2026/dec/14/hull-city-v-tottenham-premier-league-live-score-updates)
+- [Netflix’s paywall World Cups in the US push soccer further into the realm of luxury | Leander Schaerlaeckens](https://www.theguardian.com/football/2026/dec/14/world-cup-broadcast-rights-us-netflix-fox)
+- [Indiana Fever fire Stephanie White as team overhaul after tumultuous season](https://www.theguardian.com/sport/2026/dec/14/indiana-fever-fire-stephanie-white-after-tumultuous-season)
 
 ### 🏈 ESPN
-- Could not fetch ESPN feed: no element found: line 1, column 0
+- [Ranking the top 50 freshmen, including 13 on CFP teams](https://www.espn.com/college-football/story/_/id/50732504/2026-top-50-freshman-ranking)
+- [NFL suspends Lions' Clark one game for altercation, post-ejection actions](https://www.espn.com/nfl/story/_/id/50782913/nfl-suspends-lions-safety-clark-one-game)
+- [Source: Eagles' chief medical officer takes leave amid Hurts investigation](https://www.espn.com/nfl/story/_/id/50783029/source-eagles-chief-medical-officer-takes-personal-leave)
 
 ---
 
 ## 📊 Markets
 
 ### ₿ Bitcoin (BTC/USD)
-**$47,935**
-vs yesterday's close: 🟢 ▲ +$321 (+0.67%)
-Trend: ➡️ Flat around 7d MA (+0.3%)
+**$46,402**
+vs yesterday's close: 🔴 ▼ $-1,175 (-2.47%)
+Trend: 📉 Below 7d MA by 2.5%
 
 ### 🇺🇸 S&P 500
-**7,066.2**
-vs previous close: 🟢 ▲ +19.6 (+0.28%)
-Trend: 📉 Below 7d MA by 2.2%
+**6,984.6**
+vs previous close: 🔴 ▼ -81.6 (-1.15%)
+Trend: 📉 Below 7d MA by 2.5%
 
 ---
 
-<sub>Last updated: 2026-12-13 19:43 GMT</sub>
+<sub>Last updated: 2026-12-14 21:58 GMT</sub>
