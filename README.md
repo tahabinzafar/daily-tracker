@@ -4,74 +4,72 @@
 
 ---
 
-## 📅 Monday, 14 December 2026
+## 📅 Wednesday, 16 December 2026
 
 ---
 
 ## 🌤️ London Weather
 
-**11°C** (feels like 9°C) — Overcast 
-High 12°C / Low 8°C &nbsp;|&nbsp; Humidity 87%
+**11°C** (feels like 8°C) — Patchy rain nearby
+High 12°C / Low 6°C &nbsp;|&nbsp; Humidity 88%
 
-> 🧣 Chilly out. A jacket and scarf will do.
+> 🌧️ Cold and wet — layers plus a waterproof.
 
 ---
 
 ## 🗞️ World News
 
 ### 📰 BBC News
-- ['We've lived the same stories,' Gisèle Pelicot tells Joanne Young as they meet for the first time](https://www.bbc.co.uk/news/articles/cqrkgv6787k1o?at_medium=RSS&at_campaign=rss)
-- [A hug, tears and a message of hope - watch Joanne Young and Gisèle Pelicot's emotional encounter](https://www.bbc.co.uk/news/videos/cwm25r0z41nyo?at_medium=RSS&at_campaign=rss)
-- [Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'](https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss)
+- [West Ham co-owner David Sullivan faces new sexual misconduct claims from 12 women](https://www.bbc.co.uk/news/articles/cqdjvv8zgrzdo?at_medium=RSS&at_campaign=rss)
+- [No 10 launches inquiry after leak of UK ambassador's Trump memo](https://www.bbc.co.uk/news/articles/cmwy943w1dryo?at_medium=RSS&at_campaign=rss)
+- [Mother of Henry Nowak's killer to be deported on 9 January](https://www.bbc.co.uk/news/articles/cm9w9zgzqlreo?at_medium=RSS&at_campaign=rss)
 
 ### 🌍 Al Jazeera
-- [Lebanon judge acts on Beirut port blast: Who could be held responsible?](https://www.aljazeera.com/news/2026/12/14/lebanon-judge-acts-on-beirut-port-blast-who-could-be-held-responsible?traffic_source=rss)
-- [EU’s Kallas headed to Israel for talks with new gov’t on potential reset](https://www.aljazeera.com/news/2026/12/14/eus-kallas-headed-to-israel-for-talks-with-new-govt-on-potential-reset?traffic_source=rss)
-- [How do the Houthis keep attacking Saudi Arabia?](https://www.aljazeera.com/video/newsfeed/2026/12/14/how-do-the-houthis-keep-attacking-saudi-arabia?traffic_source=rss)
+- [Could regional rivalries widen Sudan’s war?](https://www.aljazeera.com/news/2026/12/16/could-regional-rivalries-widen-sudans-war?traffic_source=rss)
+- [Apartment evictions spark violent clashes in Berlin](https://www.aljazeera.com/video/newsfeed/2026/12/16/apartment-evictions-spark-violent-clashes-in-berlin?traffic_source=rss)
+- [Iran war live: Tehran moves to ‘break’ US blockade as orders go out](https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out?traffic_source=rss)
 
 ### 🌐 The Guardian
+- [Survivors struggle to find help as sexual violence surges in DRC, doctors report](https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report)
+- [Morocco appoints first ambassador to Israel to deepen ties](https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador)
 - [Goons for hire: gangs using TikTok to advertise services to Kenyan politicians](https://www.theguardian.com/world/2026/dec/14/violent-political-gangs-in-kenya-use-tiktok-to-advertise-their-services)
-- [Somalia’s national airline takes off again 35 years after outbreak of civil war](https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu)
-- [Human rights must not be afterthought in dealings with Gulf states, EU told](https://www.theguardian.com/world/2026/dec/14/human-rights-must-not-be-afterthought-in-dealings-with-gulf-states-eu-told)
 
 ---
 
 ## ⚽ Sports
 
 ### 🏟️ BBC Sport
-- [How Man Utd defence has got worse - and a dilemma for January](https://www.bbc.co.uk/sport/football/articles/crjwj515151yo?at_medium=RSS&at_campaign=rss)
-- [Fury does not need to fight anymore - Warren](https://www.bbc.co.uk/sport/boxing/articles/cwr7gdk553g5o?at_medium=RSS&at_campaign=rss)
-- [Vasseur resigns as Ferrari team boss after difficult season](https://www.bbc.co.uk/sport/formula1/articles/c6lywezvrrn8o?at_medium=RSS&at_campaign=rss)
+- [Cherki's perfect response serves as reminder of magical talent](https://www.bbc.co.uk/sport/football/articles/cqdj1vzym0rpo?at_medium=RSS&at_campaign=rss)
+- [Teenager Self becomes second-youngest main-draw winner](https://www.bbc.co.uk/sport/darts/articles/c65y1n08nz57o?at_medium=RSS&at_campaign=rss)
+- [West Ham co-owner Sullivan faces new sexual misconduct claims](https://www.bbc.co.uk/news/articles/cqdjvv8zgrzdo?at_medium=RSS&at_campaign=rss)
 
 ### 📺 Sky Sports Football
-- [Brundle: Hamilton and Leclerc will be shocked Vasseur has gone](https://www.skysports.com/f1/news/12040/13623926/fred-vasseur-lewis-hamilton-and-charles-leclerc-will-be-shocked-by-ferrari-team-principals-sudden-exit-says-martin-brundle)
-- [Carra: Man Utd must stop trying to play like a top team away from home](https://www.skysports.com/football/news/12040/13623900/manchester-united-have-got-to-stop-playing-like-a-top-team-away-from-home-and-need-to-play-like-a-relegation-side-says-jamie-carragher)
-- [Palace latest: Eagles open to ending Guessand’s loan from Villa](https://www.skysports.com/football/live-blog/12040/13279298/crystal-palace-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights)
+- [Self: I've never thought of emulating Littler - 'I only wanted to win a set!'](https://www.skysports.com/darts/news/12040/13624218/archie-self-ive-never-thought-of-emulating-luke-littler-at-world-darts-championship-at-alexandra-palace-i-only-wanted-to-win-a-set-here)
+- [Man City latest: 'Cherki could be new Cantona - but has problem in a Maresca side'](https://www.skysports.com/football/live-blog/12040/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts)
+- [Sunderland latest: Le Bris missing Le Fee and Xhaka for quarter-final](https://www.skysports.com/football/live-blog/12040/13375102/sunderland-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts)
 
 ### 🏅 The Guardian Sport
-- [Hull City v Tottenham: Premier League – live](https://www.theguardian.com/football/live/2026/dec/14/hull-city-v-tottenham-premier-league-live-score-updates)
-- [Netflix’s paywall World Cups in the US push soccer further into the realm of luxury | Leander Schaerlaeckens](https://www.theguardian.com/football/2026/dec/14/world-cup-broadcast-rights-us-netflix-fox)
-- [Indiana Fever fire Stephanie White as team overhaul after tumultuous season](https://www.theguardian.com/sport/2026/dec/14/indiana-fever-fire-stephanie-white-after-tumultuous-season)
+- [Folding clubs, pro-rel plans and $25m expansion fees: has USL become soccer’s wild west?](https://www.theguardian.com/football/2026/dec/15/usl-club-folding-business-model-oakland-roots)
+- [Deion Sanders says critics tried to paint son Shedeur as a ‘dumb Negro’ before NFL draft](https://www.theguardian.com/sport/2026/dec/15/deion-sanders-shedeur-critics-nfl-draft-cleveland-browns)
+- [Ferrari need new direction after Vasseur exit but the way ahead is far from clear](https://www.theguardian.com/sport/2026/dec/15/ferrari-need-new-direction-fred-vasseur-exit-lewis-hamilton-charles-leclerc-formula-one-f1)
 
 ### 🏈 ESPN
-- [Ranking the top 50 freshmen, including 13 on CFP teams](https://www.espn.com/college-football/story/_/id/50732504/2026-top-50-freshman-ranking)
-- [NFL suspends Lions' Clark one game for altercation, post-ejection actions](https://www.espn.com/nfl/story/_/id/50782913/nfl-suspends-lions-safety-clark-one-game)
-- [Source: Eagles' chief medical officer takes leave amid Hurts investigation](https://www.espn.com/nfl/story/_/id/50783029/source-eagles-chief-medical-officer-takes-personal-leave)
+- Could not fetch ESPN feed: no element found: line 1, column 0
 
 ---
 
 ## 📊 Markets
 
 ### ₿ Bitcoin (BTC/USD)
-**$46,402**
-vs yesterday's close: 🔴 ▼ $-1,175 (-2.47%)
-Trend: 📉 Below 7d MA by 2.5%
+**$44,333**
+vs yesterday's close: 🟢 ▲ +$81 (+0.18%)
+Trend: 📉 Below 7d MA by 4.0%
 
 ### 🇺🇸 S&P 500
-**6,984.6**
-vs previous close: 🔴 ▼ -81.6 (-1.15%)
-Trend: 📉 Below 7d MA by 2.5%
+**6,893.5**
+vs previous close: 🔴 ▼ -91.1 (-1.30%)
+Trend: 📉 Below 7d MA by 3.0%
 
 ---
 
-<sub>Last updated: 2026-12-14 21:58 GMT</sub>
+<sub>Last updated: 2026-12-16 00:55 GMT</sub>
