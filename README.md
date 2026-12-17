@@ -4,54 +4,54 @@
 
 ---
 
-## 📅 Wednesday, 16 December 2026
+## 📅 Thursday, 17 December 2026
 
 ---
 
 ## 🌤️ London Weather
 
-**12°C** (feels like 9°C) — Patchy rain nearby
-High 12°C / Low 7°C &nbsp;|&nbsp; Humidity 81%
+**6°C** (feels like 4°C) — Sunny
+High 10°C / Low 5°C &nbsp;|&nbsp; Humidity 93%
 
-> 🌧️ Cold and wet — layers plus a waterproof.
+> 🧣 Chilly out. A jacket and scarf will do.
 
 ---
 
 ## 🗞️ World News
 
 ### 📰 BBC News
-- [Katie Razzall: The new £150 fee for the BBC will be a tough sell](https://www.bbc.co.uk/news/articles/cjx2r3127yr2o?at_medium=RSS&at_campaign=rss)
-- [West Ham co-owner David Sullivan faces new sexual misconduct claims from 12 women](https://www.bbc.co.uk/news/articles/cqdjvv8zgrzdo?at_medium=RSS&at_campaign=rss)
-- [UK inflation rate holds steady as cheaper fuel offsets higher food costs](https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss)
+- [Poundland rescued in last-minute deal that will save more than 10,000 jobs](https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss)
+- [Trump vetoes Epstein files bill minutes before deadline](https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss)
+- [TikTok fined €1.9bn and told to stop 'addictive features'](https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss)
 
 ### 🌍 Al Jazeera
-- [Khelif empowering a new generation of female boxers](https://www.aljazeera.com/video/newsfeed/2026/12/16/khelif-empowering-a-new-generation-of-female-boxers?traffic_source=rss)
-- [UK far-right activist Tommy Robinson handed suspended 12-month prison term](https://www.aljazeera.com/news/2026/12/16/uk-far-right-activist-tommy-robinson-handed-suspended-12-month-prison-term?traffic_source=rss)
-- [Papuan protesters clash with Indonesian police after deadly riots](https://www.aljazeera.com/video/newsfeed/2026/12/16/papuan-protesters-clash-with-indonesian-police-after-deadly-riots?traffic_source=rss)
+- [Police search Spain’s Vox party offices as part of EU probe into fraud](https://www.aljazeera.com/news/2026/12/17/police-search-spains-vox-party-offices-as-part-of-eu-probe-into-fraud?traffic_source=rss)
+- [DR Congo hits back over Belgian probe into President Tshisekedi’s family](https://www.aljazeera.com/news/2026/12/17/dr-congo-hits-back-over-belgian-probe-into-president-tshisekedis-family?traffic_source=rss)
+- [Anger in Kashmir as India appoints 5 unelected members to regional assembly](https://www.aljazeera.com/news/2026/12/17/anger-in-kashmir-as-india-appoints-5-unelected-members-to-regional-assembly?traffic_source=rss)
 
 ### 🌐 The Guardian
+- [Museveni’s son calls for repeal of Uganda’s draconian anti-gay laws](https://www.theguardian.com/global-development/2026/dec/17/musevenis-son-calls-for-repeal-of-ugandas-draconian-anti-gay-laws)
 - [UK diplomats call for release of UN report on UAE’s role in Sudan civil war](https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war)
 - [Survivors struggle to find help as sexual violence surges in DRC, doctors report](https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report)
-- [Morocco appoints first ambassador to Israel to deepen ties](https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador)
 
 ---
 
 ## ⚽ Sports
 
 ### 🏟️ BBC Sport
-- [Newcastle United announce plan to build new stadium](https://www.bbc.co.uk/sport/football/articles/cjqlqnxe06xlo?at_medium=RSS&at_campaign=rss)
-- ['Nonsense' - clubs frustrated by potential Man City January transfers](https://www.bbc.co.uk/sport/football/articles/ck792pyq3z9po?at_medium=RSS&at_campaign=rss)
-- [Batter McKinney ruled out of England tour](https://www.bbc.co.uk/sport/cricket/articles/cm9q8zzwpg18o?at_medium=RSS&at_campaign=rss)
+- [McIlroy goes close to hole-in-one with putter](https://www.bbc.co.uk/sport/golf/articles/cm0l33n1pwk6o?at_medium=RSS&at_campaign=rss)
+- [Earps saves five penalties in London City shootout win](https://www.bbc.co.uk/sport/football/articles/c623jjm2lgy8o?at_medium=RSS&at_campaign=rss)
+- [I've always been called slow & now I know why - Joyce](https://www.bbc.co.uk/sport/boxing/articles/cme3d0g0wglno?at_medium=RSS&at_campaign=rss)
 
 ### 📺 Sky Sports Football
-- [Scheffler wins fifth-straight PGA Tour Player of the Year award](https://www.skysports.com/golf/news/12040/13624469/scottie-scheffler-crowned-pga-tours-player-of-the-year-for-2026-as-world-no-1-edges-out-rory-mcilroy-to-win-fifth-straight-award)
-- [World Championship LIVE! Rock up next as Doets, Owen breeze through](https://www.skysports.com/darts/live-blog/12040/13623759/world-darts-championship-kevin-doets-josh-rock-raymond-van-barneveld-luke-humphries-all-in-first-round-action-at-alexandra-palace)
-- [Hall and Robinson among Man Utd January targets but not Balogun](https://www.skysports.com/football/news/12040/13624476/man-utd-transfer-news-lewis-hall-and-antonee-robinson-among-january-targets-but-not-florin-balogun)
+- [Wells: I hit rock bottom last season - now I'm as good as ever](https://www.skysports.com/football/news/12040/13623798/nahki-wells-exclusive-lutons-36-year-old-striker-is-in-hot-form-and-just-one-away-from-200-goals-in-english-football)
+- [New Zealand in control until Starc strikes for Australia](https://www.skysports.com/cricket/news/12040/13624736/new-zealand-in-control-vs-australia-until-mitchell-starc-takes-two-quick-wickets-in-second-test-in-adelaide)
+- [Wright ready to prove doubters wrong vs Coates at Worlds](https://www.skysports.com/darts/news/12040/13622251/peter-wright-ready-to-prove-doubters-wrong-vs-henry-coates-at-world-darts-championship-i-will-win-a-third-world-title)
 
 ### 🏅 The Guardian Sport
+- [NBA expected to award expansion teams to Las Vegas and Seattle in $21bn deal](https://www.theguardian.com/sport/2026/dec/16/nba-expansion-las-vegas-seattle-supersonics-2029)
 - [Demise of Oakland Roots speaks to US soccer’s lack of concern for community](https://www.theguardian.com/football/2026/dec/16/demise-of-oakland-roots-speaks-to-us-soccers-lack-of-concern-for-community)
-- [The Knicks waited 53 years for a championship. How did it all go wrong so quickly?](https://www.theguardian.com/sport/2026/dec/16/new-york-knicks-nba-title-defense-hangover-james-dolan-controversy)
-- [Arsenal won Premier League in 2025-26 despite also heading top-tier injury table](https://www.theguardian.com/football/2026/dec/16/arsenal-won-premier-league-despite-also-heading-injury-table)
+- [Muñoz at the double as Liverpool sweep aside Bournemouth to reach Carabao Cup semis](https://www.theguardian.com/football/2026/dec/16/liverpool-bournemouth-carabao-cup-quarter-final-match-report)
 
 ### 🏈 ESPN
 - Could not fetch ESPN feed: no element found: line 1, column 0
@@ -61,15 +61,15 @@ High 12°C / Low 7°C &nbsp;|&nbsp; Humidity 81%
 ## 📊 Markets
 
 ### ₿ Bitcoin (BTC/USD)
-**$42,825**
-vs yesterday's close: 🔴 ▼ $-1,427 (-3.23%)
-Trend: 📉 Below 7d MA by 6.8%
+**$45,732**
+vs yesterday's close: 🟢 ▲ +$1,734 (+3.94%)
+Trend: ➡️ Flat around 7d MA (-0.5%)
 
 ### 🇺🇸 S&P 500
-**6,912.1**
-vs previous close: 🟢 ▲ +18.6 (+0.27%)
-Trend: 📉 Below 7d MA by 2.1%
+**6,974.1**
+vs previous close: 🟢 ▲ +80.6 (+1.17%)
+Trend: 📉 Below 7d MA by 1.3%
 
 ---
 
-<sub>Last updated: 2026-12-16 15:48 GMT</sub>
+<sub>Last updated: 2026-12-17 11:27 GMT</sub>
