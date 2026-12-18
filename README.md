@@ -4,14 +4,14 @@
 
 ---
 
-## 📅 Thursday, 17 December 2026
+## 📅 Friday, 18 December 2026
 
 ---
 
 ## 🌤️ London Weather
 
-**6°C** (feels like 4°C) — Sunny
-High 10°C / Low 5°C &nbsp;|&nbsp; Humidity 93%
+**9°C** (feels like 6°C) — Cloudy
+High 10°C / Low 8°C &nbsp;|&nbsp; Humidity 94%
 
 > 🧣 Chilly out. A jacket and scarf will do.
 
@@ -20,38 +20,38 @@ High 10°C / Low 5°C &nbsp;|&nbsp; Humidity 93%
 ## 🗞️ World News
 
 ### 📰 BBC News
-- [Poundland rescued in last-minute deal that will save more than 10,000 jobs](https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss)
-- [Trump vetoes Epstein files bill minutes before deadline](https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss)
-- [TikTok fined €1.9bn and told to stop 'addictive features'](https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss)
+- [Palace statement was 'reasonable', Burnham says](https://www.bbc.co.uk/news/videos/cx9877qvz432o?at_medium=RSS&at_campaign=rss)
+- [Trump says he has 'nothing to hide' after Congress overrides Epstein files veto](https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss)
+- [Analysis: Republican loyalty to Trump in Congress suddenly comes crashing down](https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss)
 
 ### 🌍 Al Jazeera
-- [Police search Spain’s Vox party offices as part of EU probe into fraud](https://www.aljazeera.com/news/2026/12/17/police-search-spains-vox-party-offices-as-part-of-eu-probe-into-fraud?traffic_source=rss)
-- [DR Congo hits back over Belgian probe into President Tshisekedi’s family](https://www.aljazeera.com/news/2026/12/17/dr-congo-hits-back-over-belgian-probe-into-president-tshisekedis-family?traffic_source=rss)
-- [Anger in Kashmir as India appoints 5 unelected members to regional assembly](https://www.aljazeera.com/news/2026/12/17/anger-in-kashmir-as-india-appoints-5-unelected-members-to-regional-assembly?traffic_source=rss)
+- [How long can US hold out in Hormuz as Iran pushes back against blockade?](https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade?traffic_source=rss)
+- [Ukraine strikes key bridge that connects Russia with Crimea](https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea?traffic_source=rss)
+- [‘I want my brother back’: Families of missing Indian coal miners despair](https://www.aljazeera.com/news/2026/12/18/i-want-my-brother-back-families-of-missing-indian-coal-miners-despair?traffic_source=rss)
 
 ### 🌐 The Guardian
+- [Egypt to train new police force in Gaza after deal with Trump’s Board of Peace](https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump)
 - [Museveni’s son calls for repeal of Uganda’s draconian anti-gay laws](https://www.theguardian.com/global-development/2026/dec/17/musevenis-son-calls-for-repeal-of-ugandas-draconian-anti-gay-laws)
 - [UK diplomats call for release of UN report on UAE’s role in Sudan civil war](https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war)
-- [Survivors struggle to find help as sexual violence surges in DRC, doctors report](https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report)
 
 ---
 
 ## ⚽ Sports
 
 ### 🏟️ BBC Sport
-- [McIlroy goes close to hole-in-one with putter](https://www.bbc.co.uk/sport/golf/articles/cm0l33n1pwk6o?at_medium=RSS&at_campaign=rss)
-- [Earps saves five penalties in London City shootout win](https://www.bbc.co.uk/sport/football/articles/c623jjm2lgy8o?at_medium=RSS&at_campaign=rss)
-- [I've always been called slow & now I know why - Joyce](https://www.bbc.co.uk/sport/boxing/articles/cme3d0g0wglno?at_medium=RSS&at_campaign=rss)
+- ['Bring on relegation' - why some Man Utd fans want the drop](https://www.bbc.co.uk/sport/football/articles/cm79p57xg881o?at_medium=RSS&at_campaign=rss)
+- [Ferrari fire head of track engineering Togninalli](https://www.bbc.co.uk/sport/formula1/articles/cxlyll4y5q9vo?at_medium=RSS&at_campaign=rss)
+- [Araujo opens up on Barca struggles, sleeping tablets and Reds move](https://www.bbc.co.uk/sport/football/articles/cmewvvdgnk5ko?at_medium=RSS&at_campaign=rss)
 
 ### 📺 Sky Sports Football
-- [Wells: I hit rock bottom last season - now I'm as good as ever](https://www.skysports.com/football/news/12040/13623798/nahki-wells-exclusive-lutons-36-year-old-striker-is-in-hot-form-and-just-one-away-from-200-goals-in-english-football)
-- [New Zealand in control until Starc strikes for Australia](https://www.skysports.com/cricket/news/12040/13624736/new-zealand-in-control-vs-australia-until-mitchell-starc-takes-two-quick-wickets-in-second-test-in-adelaide)
-- [Wright ready to prove doubters wrong vs Coates at Worlds](https://www.skysports.com/darts/news/12040/13622251/peter-wright-ready-to-prove-doubters-wrong-vs-henry-coates-at-world-darts-championship-i-will-win-a-third-world-title)
+- [Ferrari announce exit of second senior figure](https://www.skysports.com/f1/live-blog/12040/12466779/f1-news-rumours-and-gossip-formula-1-latest-updates-on-teams-driver-transfer-market-and-contracts)
+- [Weekend Winners: Kate, Sam and Declan have their say on the Long Walk Hurdle](https://www.skysports.com/racing/news/12040/13625261/long-walk-hurdle-tips-kate-sam-and-dec-take-each-other-on-in-the-ascot-grade-one)
+- [Mahomes says Chiefs 'can't be stopped' as he shrugs off injury](https://www.skysports.com/nfl/news/12040/13625217/patrick-mahomes-not-concerned-by-injury-and-believes-kansas-city-chiefs-have-shown-they-cannot-be-stopped-when-at-their-best)
 
 ### 🏅 The Guardian Sport
-- [NBA expected to award expansion teams to Las Vegas and Seattle in $21bn deal](https://www.theguardian.com/sport/2026/dec/16/nba-expansion-las-vegas-seattle-supersonics-2029)
-- [Demise of Oakland Roots speaks to US soccer’s lack of concern for community](https://www.theguardian.com/football/2026/dec/16/demise-of-oakland-roots-speaks-to-us-soccers-lack-of-concern-for-community)
-- [Muñoz at the double as Liverpool sweep aside Bournemouth to reach Carabao Cup semis](https://www.theguardian.com/football/2026/dec/16/liverpool-bournemouth-carabao-cup-quarter-final-match-report)
+- [NFL playoff race: Bears v Bills is a riveting potential Super Bowl preview](https://www.theguardian.com/sport/2026/dec/18/nfl-playoff-race-bears-bills-panthers-giants-dolphins)
+- [‘Leeds was a big learning point’: Jack Harrison on being valued and aiming high in MLS](https://www.theguardian.com/football/2026/dec/18/jack-harrison-new-england-revolution-mls-cup-leeds)
+- [Premier League: 10 things to look out for this weekend](https://www.theguardian.com/football/2026/dec/18/premier-league-10-things-to-look-out-for-this-weekend)
 
 ### 🏈 ESPN
 - Could not fetch ESPN feed: no element found: line 1, column 0
@@ -61,15 +61,15 @@ High 10°C / Low 5°C &nbsp;|&nbsp; Humidity 93%
 ## 📊 Markets
 
 ### ₿ Bitcoin (BTC/USD)
-**$45,732**
-vs yesterday's close: 🟢 ▲ +$1,734 (+3.94%)
-Trend: ➡️ Flat around 7d MA (-0.5%)
+**$44,551**
+vs yesterday's close: 🔴 ▼ $-223 (-0.50%)
+Trend: 📉 Below 7d MA by 2.1%
 
 ### 🇺🇸 S&P 500
-**6,974.1**
-vs previous close: 🟢 ▲ +80.6 (+1.17%)
-Trend: 📉 Below 7d MA by 1.3%
+**7,196.6**
+vs previous close: 🟢 ▲ +222.5 (+3.19%)
+Trend: 📈 Above 7d MA by 1.9%
 
 ---
 
-<sub>Last updated: 2026-12-17 11:27 GMT</sub>
+<sub>Last updated: 2026-12-18 10:56 GMT</sub>
