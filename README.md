@@ -4,14 +4,14 @@
 
 ---
 
-## 📅 Friday, 18 December 2026
+## 📅 Saturday, 19 December 2026
 
 ---
 
 ## 🌤️ London Weather
 
-**9°C** (feels like 6°C) — Cloudy
-High 10°C / Low 8°C &nbsp;|&nbsp; Humidity 94%
+**8°C** (feels like 5°C) — Partly cloudy
+High 10°C / Low 7°C &nbsp;|&nbsp; Humidity 93%
 
 > 🧣 Chilly out. A jacket and scarf will do.
 
@@ -20,38 +20,38 @@ High 10°C / Low 8°C &nbsp;|&nbsp; Humidity 94%
 ## 🗞️ World News
 
 ### 📰 BBC News
-- [Palace statement was 'reasonable', Burnham says](https://www.bbc.co.uk/news/videos/cx9877qvz432o?at_medium=RSS&at_campaign=rss)
-- [Trump says he has 'nothing to hide' after Congress overrides Epstein files veto](https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss)
-- [Analysis: Republican loyalty to Trump in Congress suddenly comes crashing down](https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss)
+- [Cambridge chancellor denies misconduct towards students after university investigation](https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss)
+- [Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling](https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss)
+- [Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO](https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss)
 
 ### 🌍 Al Jazeera
-- [How long can US hold out in Hormuz as Iran pushes back against blockade?](https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade?traffic_source=rss)
-- [Ukraine strikes key bridge that connects Russia with Crimea](https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea?traffic_source=rss)
-- [‘I want my brother back’: Families of missing Indian coal miners despair](https://www.aljazeera.com/news/2026/12/18/i-want-my-brother-back-families-of-missing-indian-coal-miners-despair?traffic_source=rss)
+- [Powerful floods leave 11 dead and more missing in Ecuador](https://www.aljazeera.com/news/2026/12/19/powerful-floods-leave-11-dead-and-more-missing-in-ecuador?traffic_source=rss)
+- [Trump threatens to pull US troops from South Korea over trade deficit](https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss)
+- [‘We need justice’: Families mourn Nepali soldiers killed by Israel in Syria](https://www.aljazeera.com/features/2026/12/19/we-need-justice-families-mourn-nepali-troops-killed-by-israel-in-syria?traffic_source=rss)
 
 ### 🌐 The Guardian
+- [Equatorial Guinea could send man deported by US back to Eritrea, UN warns](https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation)
 - [Egypt to train new police force in Gaza after deal with Trump’s Board of Peace](https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump)
 - [Museveni’s son calls for repeal of Uganda’s draconian anti-gay laws](https://www.theguardian.com/global-development/2026/dec/17/musevenis-son-calls-for-repeal-of-ugandas-draconian-anti-gay-laws)
-- [UK diplomats call for release of UN report on UAE’s role in Sudan civil war](https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war)
 
 ---
 
 ## ⚽ Sports
 
 ### 🏟️ BBC Sport
-- ['Bring on relegation' - why some Man Utd fans want the drop](https://www.bbc.co.uk/sport/football/articles/cm79p57xg881o?at_medium=RSS&at_campaign=rss)
-- [Ferrari fire head of track engineering Togninalli](https://www.bbc.co.uk/sport/formula1/articles/cxlyll4y5q9vo?at_medium=RSS&at_campaign=rss)
-- [Araujo opens up on Barca struggles, sleeping tablets and Reds move](https://www.bbc.co.uk/sport/football/articles/cmewvvdgnk5ko?at_medium=RSS&at_campaign=rss)
+- [New Zealand lead despite another Head century](https://www.bbc.co.uk/sport/cricket/articles/cwrkgkjkr12ko?at_medium=RSS&at_campaign=rss)
+- [Muller helps Vancouver Whitecaps win first MLS Cup](https://www.bbc.co.uk/sport/football/articles/cmx272925q9do?at_medium=RSS&at_campaign=rss)
+- [Russell leads Bath to record away win at Newcastle](https://www.bbc.co.uk/sport/rugby-union/articles/cv36gly600e8o?at_medium=RSS&at_campaign=rss)
 
 ### 📺 Sky Sports Football
-- [Ferrari announce exit of second senior figure](https://www.skysports.com/f1/live-blog/12040/12466779/f1-news-rumours-and-gossip-formula-1-latest-updates-on-teams-driver-transfer-market-and-contracts)
-- [Weekend Winners: Kate, Sam and Declan have their say on the Long Walk Hurdle](https://www.skysports.com/racing/news/12040/13625261/long-walk-hurdle-tips-kate-sam-and-dec-take-each-other-on-in-the-ascot-grade-one)
-- [Mahomes says Chiefs 'can't be stopped' as he shrugs off injury](https://www.skysports.com/nfl/news/12040/13625217/patrick-mahomes-not-concerned-by-injury-and-believes-kansas-city-chiefs-have-shown-they-cannot-be-stopped-when-at-their-best)
+- [Transfer Centre LIVE! De Zerbi says Richarlison 'decides everything'](https://www.skysports.com/football/live-blog/12040/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours)
+- [Root hits fifty as England lead South Africa by 409 at lunch LIVE!](https://www.skysports.com/cricket/live-blog/12040/13625540/south-africa-vs-england-first-test-day-three-live-latest-cricket-score-commentary-video-and-analysis-from-wanderers-stadium-in-johannesburg)
+- [Head hits historic century with Australia-New Zealand second Test even](https://www.skysports.com/cricket/news/12040/13625557/travis-head-takes-historic-century-at-the-adelaide-oval-with-australia-and-new-zealand-evenly-poised-in-second-test)
 
 ### 🏅 The Guardian Sport
+- [Whitecaps reach the mountaintop with 1-0 win over Revolution in MLS Cup](https://www.theguardian.com/football/2026/dec/18/mls-cup-vancovuer-whitecaps-new-england-revolution)
+- [Roberto Martínez is polite, pleasant and an uninspiring choice to lead the USMNT](https://www.theguardian.com/football/2026/dec/18/roberto-martinez-usmnt-coaching-job)
 - [NFL playoff race: Bears v Bills is a riveting potential Super Bowl preview](https://www.theguardian.com/sport/2026/dec/18/nfl-playoff-race-bears-bills-panthers-giants-dolphins)
-- [‘Leeds was a big learning point’: Jack Harrison on being valued and aiming high in MLS](https://www.theguardian.com/football/2026/dec/18/jack-harrison-new-england-revolution-mls-cup-leeds)
-- [Premier League: 10 things to look out for this weekend](https://www.theguardian.com/football/2026/dec/18/premier-league-10-things-to-look-out-for-this-weekend)
 
 ### 🏈 ESPN
 - Could not fetch ESPN feed: no element found: line 1, column 0
@@ -61,15 +61,15 @@ High 10°C / Low 8°C &nbsp;|&nbsp; Humidity 94%
 ## 📊 Markets
 
 ### ₿ Bitcoin (BTC/USD)
-**$44,551**
-vs yesterday's close: 🔴 ▼ $-223 (-0.50%)
-Trend: 📉 Below 7d MA by 2.1%
+**$46,916**
+vs yesterday's close: 🟢 ▲ +$1,201 (+2.63%)
+Trend: 📈 Above 7d MA by 3.0%
 
 ### 🇺🇸 S&P 500
-**7,196.6**
-vs previous close: 🟢 ▲ +222.5 (+3.19%)
-Trend: 📈 Above 7d MA by 1.9%
+**7,301.3**
+vs previous close: 🟢 ▲ +104.7 (+1.46%)
+Trend: 📈 Above 7d MA by 3.3%
 
 ---
 
-<sub>Last updated: 2026-12-18 10:56 GMT</sub>
+<sub>Last updated: 2026-12-19 10:28 GMT</sub>
