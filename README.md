@@ -4,14 +4,14 @@
 
 ---
 
-## 📅 Saturday, 19 December 2026
+## 📅 Sunday, 20 December 2026
 
 ---
 
 ## 🌤️ London Weather
 
-**8°C** (feels like 5°C) — Partly cloudy
-High 10°C / Low 7°C &nbsp;|&nbsp; Humidity 93%
+**7°C** (feels like 4°C) — Overcast
+High 8°C / Low 6°C &nbsp;|&nbsp; Humidity 93%
 
 > 🧣 Chilly out. A jacket and scarf will do.
 
@@ -20,38 +20,38 @@ High 10°C / Low 7°C &nbsp;|&nbsp; Humidity 93%
 ## 🗞️ World News
 
 ### 📰 BBC News
-- [Cambridge chancellor denies misconduct towards students after university investigation](https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss)
-- [Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling](https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss)
-- [Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO](https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss)
+- [Briefings against King over Lords plan must stop, says No 10](https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss)
+- [Eisenkot says government 'will not surrender' as Israel protests turn violent](https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss)
+- [Vance calls out hecklers as he's booed at conservative conference](https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss)
 
 ### 🌍 Al Jazeera
-- [Powerful floods leave 11 dead and more missing in Ecuador](https://www.aljazeera.com/news/2026/12/19/powerful-floods-leave-11-dead-and-more-missing-in-ecuador?traffic_source=rss)
-- [Trump threatens to pull US troops from South Korea over trade deficit](https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss)
-- [‘We need justice’: Families mourn Nepali soldiers killed by Israel in Syria](https://www.aljazeera.com/features/2026/12/19/we-need-justice-families-mourn-nepali-troops-killed-by-israel-in-syria?traffic_source=rss)
+- [War and poverty put pregnant women’s lives at risk in Yemen](https://www.aljazeera.com/features/2026/12/20/war-and-poverty-put-pregnant-womens-lives-at-risk-in-yemen?traffic_source=rss)
+- [In Sheikh Jarrah, the Palestinians’ uphill battle to stay is never over](https://www.aljazeera.com/news/2026/12/20/in-sheikh-jarrah-the-palestinians-uphill-battle-to-stay-is-never-over?traffic_source=rss)
+- [Saudi-led coalition says Houthi drone hits Jeddah gas facility](https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss)
 
 ### 🌐 The Guardian
+- [Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants](https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research)
 - [Equatorial Guinea could send man deported by US back to Eritrea, UN warns](https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation)
 - [Egypt to train new police force in Gaza after deal with Trump’s Board of Peace](https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump)
-- [Museveni’s son calls for repeal of Uganda’s draconian anti-gay laws](https://www.theguardian.com/global-development/2026/dec/17/musevenis-son-calls-for-repeal-of-ugandas-draconian-anti-gay-laws)
 
 ---
 
 ## ⚽ Sports
 
 ### 🏟️ BBC Sport
-- [New Zealand lead despite another Head century](https://www.bbc.co.uk/sport/cricket/articles/cwrkgkjkr12ko?at_medium=RSS&at_campaign=rss)
-- [Muller helps Vancouver Whitecaps win first MLS Cup](https://www.bbc.co.uk/sport/football/articles/cmx272925q9do?at_medium=RSS&at_campaign=rss)
-- [Russell leads Bath to record away win at Newcastle](https://www.bbc.co.uk/sport/rugby-union/articles/cv36gly600e8o?at_medium=RSS&at_campaign=rss)
+- [Man Utd's January signings need 'mentality for a relegation battle'](https://www.bbc.co.uk/sport/football/articles/c60md3zxl27do?at_medium=RSS&at_campaign=rss)
+- [New Zealand declare to set up thrilling finish v Australia](https://www.bbc.co.uk/sport/cricket/articles/cvkggjjg8304o?at_medium=RSS&at_campaign=rss)
+- [Pochettino was once his 'protection', now Arteta is the benchmark](https://www.bbc.co.uk/sport/football/articles/cr15e59v5ggdo?at_medium=RSS&at_campaign=rss)
 
 ### 📺 Sky Sports Football
-- [Transfer Centre LIVE! De Zerbi says Richarlison 'decides everything'](https://www.skysports.com/football/live-blog/12040/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours)
-- [Root hits fifty as England lead South Africa by 409 at lunch LIVE!](https://www.skysports.com/cricket/live-blog/12040/13625540/south-africa-vs-england-first-test-day-three-live-latest-cricket-score-commentary-video-and-analysis-from-wanderers-stadium-in-johannesburg)
-- [Head hits historic century with Australia-New Zealand second Test even](https://www.skysports.com/cricket/news/12040/13625557/travis-head-takes-historic-century-at-the-adelaide-oval-with-australia-and-new-zealand-evenly-poised-in-second-test)
+- [Starc, Carey limp off as Australia set record chase by New Zealand](https://www.skysports.com/cricket/news/12040/13626004/mitchell-starc-alex-carey-suffer-injury-scares-for-australia-as-new-zealand-set-hosts-record-chase-in-bid-for-second-test-victory)
+- [Haney calls out Garcia after beating Paro to unify titles](https://www.skysports.com/boxing/news/12040/13625992/devin-haney-calls-out-ryan-garcia-after-defeating-liam-paro-by-unanimous-decision-to-wbo-ibf-welterweight-world-boxing-titles)
+- [Bears at Bills | Week Fifteen NFL highlights](https://www.skysports.com/watch/video/13626003/chicago-bears-at-buffalo-bills-week-fifteen-nfl-highlights)
 
 ### 🏅 The Guardian Sport
-- [Whitecaps reach the mountaintop with 1-0 win over Revolution in MLS Cup](https://www.theguardian.com/football/2026/dec/18/mls-cup-vancovuer-whitecaps-new-england-revolution)
-- [Roberto Martínez is polite, pleasant and an uninspiring choice to lead the USMNT](https://www.theguardian.com/football/2026/dec/18/roberto-martinez-usmnt-coaching-job)
-- [NFL playoff race: Bears v Bills is a riveting potential Super Bowl preview](https://www.theguardian.com/sport/2026/dec/18/nfl-playoff-race-bears-bills-panthers-giants-dolphins)
+- [US Senate sends landmark college sports overhaul to Trump’s desk](https://www.theguardian.com/sport/2026/dec/20/us-senate-protect-college-sports-act-international-athletes-ncaa)
+- [Bills battle past Bears to clinch AFC East as Seahawks fight back to clip Eagles](https://www.theguardian.com/sport/2026/dec/20/nfl-roundup-buffalo-bills-chicago-bears-josh-allen-seahawks-eagles)
+- [‘I want that get-back’: Haney dominates Paro to unify titles then calls out Garcia](https://www.theguardian.com/sport/2026/dec/20/devin-haney-liam-paro-fight-report-welterweight-unification-ryan-garcia)
 
 ### 🏈 ESPN
 - Could not fetch ESPN feed: no element found: line 1, column 0
@@ -61,9 +61,9 @@ High 10°C / Low 7°C &nbsp;|&nbsp; Humidity 93%
 ## 📊 Markets
 
 ### ₿ Bitcoin (BTC/USD)
-**$46,916**
-vs yesterday's close: 🟢 ▲ +$1,201 (+2.63%)
-Trend: 📈 Above 7d MA by 3.0%
+**$46,365**
+vs yesterday's close: 🔴 ▼ $-678 (-1.44%)
+Trend: 📈 Above 7d MA by 2.1%
 
 ### 🇺🇸 S&P 500
 **7,301.3**
@@ -72,4 +72,4 @@ Trend: 📈 Above 7d MA by 3.3%
 
 ---
 
-<sub>Last updated: 2026-12-19 10:28 GMT</sub>
+<sub>Last updated: 2026-12-20 10:35 GMT</sub>
