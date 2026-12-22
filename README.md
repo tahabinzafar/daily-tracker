@@ -4,14 +4,14 @@
 
 ---
 
-## 📅 Monday, 21 December 2026
+## 📅 Tuesday, 22 December 2026
 
 ---
 
 ## 🌤️ London Weather
 
-**6°C** (feels like 4°C) — Overcast 
-High 9°C / Low 5°C &nbsp;|&nbsp; Humidity 88%
+**6°C** (feels like 4°C) — Partly cloudy 
+High 7°C / Low 4°C &nbsp;|&nbsp; Humidity 81%
 
 > 🧣 Chilly out. A jacket and scarf will do.
 
@@ -20,56 +20,58 @@ High 9°C / Low 5°C &nbsp;|&nbsp; Humidity 88%
 ## 🗞️ World News
 
 ### 📰 BBC News
-- [Frankie Valli, the Four Seasons singer who inspired Jersey Boys musical, dies aged 92](https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss)
-- [Government says councils confident they can offer rough sleepers route off street by Christmas](https://www.bbc.co.uk/news/articles/ckreed217w3zo?at_medium=RSS&at_campaign=rss)
-- [Briefings against King over Lords plan are unacceptable, Rayner says](https://www.bbc.co.uk/news/articles/cq1jjlkn8254o?at_medium=RSS&at_campaign=rss)
+- [Sixth man jailed for sexual abuse of Joanne Young](https://www.bbc.co.uk/news/articles/cjqllvyeql4yo?at_medium=RSS&at_campaign=rss)
+- [Burnham calls for men and boys to call out abuse after Joanne Young case](https://www.bbc.co.uk/news/articles/cqpvv2mp9evvo?at_medium=RSS&at_campaign=rss)
+- [Bodycam shows parents pleading with boy, 14, to talk about murdering teenager](https://www.bbc.co.uk/news/articles/cmeqq5wqy1jxo?at_medium=RSS&at_campaign=rss)
 
 ### 🌍 Al Jazeera
-- [Philippine’s president picks ex-comedian Vicente ‌Sotto as VP](https://www.aljazeera.com/video/newsfeed/2026/12/21/philippines-president-picks-ex-comedian-vicente-sotto-as-vp?traffic_source=rss)
-- [North Korea’s growing nuclear and missile arsenal, visualised](https://www.aljazeera.com/news/2026/12/21/north-koreas-growing-nuclear-and-missile-arsenal-visualised?traffic_source=rss)
-- [‘Door to Gaza is open’: French FM calls on Israel to lift blockade](https://www.aljazeera.com/news/2026/12/21/door-to-gaza-is-open-french-fm-calls-on-israel-to-lift-blockade?traffic_source=rss)
+- [Migrant recounts ordeal at traffickers’ detention camp on Thai island](https://www.aljazeera.com/video/newsfeed/2026/12/22/migrant-recounts-ordeal-at-traffickers-detention-camp-on-thai-island?traffic_source=rss)
+- [Ben Stokes named Kolkata Knight Riders captain for 2027 IPL season](https://www.aljazeera.com/sports/2026/12/22/ben-stokes-named-kolkata-knight-riders-captain-for-2027-ipl-season?traffic_source=rss)
+- [Enemies on Yemen’s battlefield, loving brothers on the phone](https://www.aljazeera.com/features/2026/12/22/enemies-on-yemens-battlefield-loving-brothers-on-the-phone?traffic_source=rss)
 
 ### 🌐 The Guardian
+- [Ethiopian refugees fleeing fighting told to leave school shelters in Kenya](https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting)
 - [King of Egyptian pop Mohamed Mounir dies aged 72](https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies)
 - [Storm Diane batters Spain with 20-metre waves](https://www.theguardian.com/environment/2026/dec/21/weather-storm-diane-spain-portugal-tanzania-floods)
-- [Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants](https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research)
 
 ---
 
 ## ⚽ Sports
 
 ### 🏟️ BBC Sport
-- ['People expected us to get smashed' - Atkinson on 'huge' win](https://www.bbc.co.uk/sport/cricket/articles/c39wwjej42jjo?at_medium=RSS&at_campaign=rss)
-- [New Zealand pull off last-gasp win over Australia](https://www.bbc.co.uk/sport/cricket/articles/cmpqqjwe7918o?at_medium=RSS&at_campaign=rss)
-- [Tottenham agree to sell Richarlison to Trabzonspor](https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o?at_medium=RSS&at_campaign=rss)
+- [Man Utd target Watkins has 'no interest' in Premier League return](https://www.bbc.co.uk/sport/football/articles/cmdxxr2yzkj9o?at_medium=RSS&at_campaign=rss)
+- [With Smith set to return, what are England's options?](https://www.bbc.co.uk/sport/cricket/articles/c6wyy9n9ppveo?at_medium=RSS&at_campaign=rss)
+- [Fraser-McGurk hits fastest Big Bash century off 32 balls](https://www.bbc.co.uk/sport/cricket/articles/cqr7752j4grjo?at_medium=RSS&at_campaign=rss)
 
 ### 📺 Sky Sports Football
-- [NFL star loses two front teeth in Packers victory - "That's all he wants for Christmas"](https://www.skysports.com/nfl/news/12040/13626462/green-bay-packers-linebacker-tyron-hopper-loses-two-front-teeth-in-win-over-miami-dolphins)
-- [From Irish league to Championship star: The rise of Jack Moylan](https://www.skysports.com/football/news/12040/13618815/jack-moylan-cardiff-city-forwards-rise-from-irish-league-to-championship-star)
-- [Merson: Man Utd's next two games are their biggest in 20 years](https://www.skysports.com/football/news/12040/13626460/man-utds-next-two-games-against-nottingham-forest-and-sunderland-are-their-biggest-in-20-years-says-paul-merson)
+- [World Darts Championship LIVE! Noppert vs Hood and Bunting in afternoon action](https://www.skysports.com/darts/live-blog/12040/13626451/world-darts-championship-live-updates-stephen-bunting-michael-smith-gian-van-veen-and-ross-smith-all-in-second-round-action-at-alexandra-palace)
+- [Transfer Centre LIVE! Send us your January transfer window questions](https://www.skysports.com/football/live-blog/12040/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours)
+- [Lyon snubbed again despite Australia injury crisis deepening](https://www.skysports.com/cricket/news/12040/13626721/australia-vs-new-zealand-nathan-lyon-overlooked-again-despite-hosts-injury-crisis-deepening-ahead-of-third-test)
 
 ### 🏅 The Guardian Sport
-- [Premier League: 10 talking points from the weekend’s action](https://www.theguardian.com/football/2026/dec/21/premier-league-10-talking-points-from-the-weekend-action)
-- [The miserable, Sisyphean Steelers are holding NFL fans hostage](https://www.theguardian.com/sport/2026/dec/21/pittsburgh-steelers-mike-mccarthy-nfl)
-- [Stranger things: welcome to the upside down where Arsenal stumble and Maguire is majestic | Barney Ronay](https://www.theguardian.com/football/2026/dec/20/mikel-arteta-mauricio-pochettino-arsenal-manchester-united-premier-league)
+- [Tommy DeVito outplays Mahomes as Patriots stun Chiefs on last-minute TD](https://www.theguardian.com/sport/2026/dec/22/chiefs-patriots-monday-night-football-tommy-devito-patrick-mahomes)
+- [David Squires on … Santa Haaland bringing joy to the football world](https://www.theguardian.com/football/picture/2026/dec/22/david-squires-on-santa-haaland-bringing-joy-to-the-football-world)
+- [The 100 best male footballers in the world 2026 – Nos 100-41](https://www.theguardian.com/football/ng-interactive/2026/dec/21/100-best-male-footballers-in-the-world-2026)
 
 ### 🏈 ESPN
-- Could not fetch ESPN feed: no element found: line 1, column 0
+- [DeVito, Patriots shock Chiefs with late TD, improve playoff chances](https://www.espn.com/nfl/story/_/id/50853122/chiefs-mahomes-walker-lose-devito-patriots-mnf)
+- [DeVito steers Patriots through 'street fight' in MNF upset of Chiefs](https://www.espn.com/nfl/story/_/id/50855580/devito-patriots-control-playoff-hopes-upset-chiefs)
+- [Nike cuts ties with KD over competing youth circuit; Durant 'shocked and saddened'](https://www.espn.com/nba/story/_/id/50851513/nike-terminates-partnership-rockets-star-kevin-durant)
 
 ---
 
 ## 📊 Markets
 
 ### ₿ Bitcoin (BTC/USD)
-**$45,065**
-vs yesterday's close: 🔴 ▼ $-1,351 (-2.91%)
-Trend: ➡️ Flat around 7d MA (-0.6%)
+**$45,367**
+vs yesterday's close: 🟢 ▲ +$372 (+0.83%)
+Trend: ➡️ Flat around 7d MA (-0.2%)
 
 ### 🇺🇸 S&P 500
-**7,301.3**
-vs previous close: 🟢 ▲ +104.7 (+1.46%)
-Trend: 📈 Above 7d MA by 3.3%
+**7,349.2**
+vs previous close: 🟢 ▲ +47.8 (+0.66%)
+Trend: 📈 Above 7d MA by 3.4%
 
 ---
 
-<sub>Last updated: 2026-12-21 12:37 GMT</sub>
+<sub>Last updated: 2026-12-22 12:25 GMT</sub>
