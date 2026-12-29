@@ -4,14 +4,14 @@
 
 ---
 
-## 📅 Monday, 28 December 2026
+## 📅 Tuesday, 29 December 2026
 
 ---
 
 ## 🌤️ London Weather
 
-**10°C** (feels like 7°C) — Partly cloudy 
-High 11°C / Low 6°C &nbsp;|&nbsp; Humidity 69%
+**9°C** (feels like 6°C) — Cloudy 
+High 10°C / Low 6°C &nbsp;|&nbsp; Humidity 78%
 
 > 🧣 Chilly out. A jacket and scarf will do.
 
@@ -20,14 +20,14 @@ High 11°C / Low 6°C &nbsp;|&nbsp; Humidity 69%
 ## 🗞️ World News
 
 ### 📰 BBC News
-- [UK 'concerned' after US military strike on Cuba](https://www.bbc.co.uk/news/articles/cm1wweylqrpvo?at_medium=RSS&at_campaign=rss)
-- [What do we know so far?](https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss)
-- [Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh](https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss)
+- [Trump said Cuba's drones and weapons were a threat - what do analysts believe?](https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss)
+- [Bombs and severed ties: What's next after US strikes on Cuba?](https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss)
+- [Discounter retailer Poundstretcher on brink of administration](https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss)
 
 ### 🌍 Al Jazeera
-- [CAF President Motsepe to lead AFCON inspection amid readiness concerns](https://www.aljazeera.com/sports/2026/12/28/caf-president-motsepe-to-lead-afcon-inspection-amid-readiness-concerns?traffic_source=rss)
-- [Tribeca Loyal wins line honours in the Sydney-Hobart yacht race in Australia](https://www.aljazeera.com/sports/2026/12/28/tribeca-loyal-wins-line-honours-in-the-sydney-hobart-yacht-race-in-australia?traffic_source=rss)
-- [China warns of countermeasures over proposed US AI chip restrictions](https://www.aljazeera.com/video/newsfeed/2026/12/28/china-warns-of-countermeasures-over-proposed-us-ai-chip-restrictions?traffic_source=rss)
+- [What ties does Cuba have to Russia and China, and could they act?](https://www.aljazeera.com/news/2026/12/29/what-ties-does-cuba-have-to-russia-and-china-and-could-they-act?traffic_source=rss)
+- [What did Sheikh Hasina achieve by a failed attempt to return to Bangladesh?](https://www.aljazeera.com/news/2026/12/29/what-did-sheikh-hasina-achieve-by-a-failed-attempt-to-return-to-bangladesh?traffic_source=rss)
+- [Why has Sudan’s army accused Ethiopia of supporting rebel RSF?](https://www.aljazeera.com/news/2026/12/29/why-has-sudans-army-accused-ethiopia-of-supporting-rebel-rsf?traffic_source=rss)
 
 ### 🌐 The Guardian
 - [‘It never ended’: former imperial powers accused of perpetuating colonialism](https://www.theguardian.com/news/2026/dec/28/former-imperial-powers-accused-perpetuating-colonialism)
@@ -39,19 +39,19 @@ High 11°C / Low 6°C &nbsp;|&nbsp; Humidity 69%
 ## ⚽ Sports
 
 ### 🏟️ BBC Sport
-- [The athlete who made history 11 seconds too late](https://www.bbc.co.uk/sport/athletics/articles/cr868d6wg9w3o?at_medium=RSS&at_campaign=rss)
-- [McNulty's Premier League half-term report: How have teams fared so far?](https://www.bbc.co.uk/sport/football/articles/c64gg9rz24pxo?at_medium=RSS&at_campaign=rss)
-- ['Player farming' and loyalty bonuses - inside football's loan market](https://www.bbc.co.uk/sport/football/articles/c6gmr3140r9zo?at_medium=RSS&at_campaign=rss)
+- [Pogba urges legends to stop 'killing' Man Utd in media](https://www.bbc.co.uk/sport/football/articles/c3lyyd8g4v44o?at_medium=RSS&at_campaign=rss)
+- [Konate on Liverpool exit and wanting to become best in the world](https://www.bbc.co.uk/sport/football/articles/c9vggeynkmn2o?at_medium=RSS&at_campaign=rss)
+- [England crumble to huge defeat in second Test](https://www.bbc.co.uk/sport/cricket/articles/cq2dd4551l01o?at_medium=RSS&at_campaign=rss)
 
 ### 📺 Sky Sports Football
-- [World Darts Championship LIVE! Seventeen-year-old Self seeks more history](https://www.skysports.com/darts/live-blog/12040/13627284/world-darts-championship-live-latest-scores-highlights-as-luke-humphries-gary-anderson-archie-self-feature-at-alexandra-palace)
-- [South Africa seven down, lead England by over 300 after Bedingham's 182 LIVE!](https://www.skysports.com/cricket/live-blog/12040/13627989/south-africa-vs-england-second-test-day-three-live-latest-cricket-score-updates-video-and-analysis-as-joe-roots-side-play-at-centurion)
-- [Highlights: Littler wins battle of the showboaters!](https://www.skysports.com/watch/video/13627975/highlights-littler-wins-battle-of-the-showboaters-beats-scott-williams-4-2)
+- [Chelsea latest: Joao Pedro avoids serious knee injury](https://www.skysports.com/football/live-blog/12040/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts)
+- [World Darts Championship LIVE! Crabtree level with Leung, Bunting vs Barney to come](https://www.skysports.com/darts/live-blog/12040/13627295/world-darts-championship-live-latest-scores-highlights-with-michael-van-gerwen-beau-greaves-and-luke-littler-in-action-at-alexandra-palace)
+- [England's batters crumble to suffer second Test defeat vs South Africa](https://www.skysports.com/cricket/news/12040/13628290/englands-batters-crumble-to-second-test-defeat-against-south-africa-as-kagiso-rabada-rips-through-tourists-top-order)
 
 ### 🏅 The Guardian Sport
-- [NFL roundup: Cowboys’ slump continues; Jets beat up Patriots](https://www.theguardian.com/sport/2026/dec/27/nfl-roundup-sunday-football-scores)
-- [The Chiefs remain Kyle Shanahan and the 49ers’ dreaded white whale](https://www.theguardian.com/sport/2026/dec/28/kyle-shanahan-san-francisco-49ers-kansas-city-chiefs)
-- [Marlins mourn ‘heartbreaking loss’ after death of 19-year-old pitcher Pedro Montero](https://www.theguardian.com/sport/2026/dec/28/pedro-montero-marlins-pitcher-dies-mlb)
+- [Jahmyr Gibbs scores twice as Lions hold off Giants to book NFC North showdown](https://www.theguardian.com/sport/2026/dec/28/detroit-lions-new-york-giants-jahmyr-gibbs-monday-night-football)
+- [US sports in 2026 showcased on-field magic … and a creeping fear of the outside world](https://www.theguardian.com/sport/2026/dec/29/us-sports-2026)
+- [Tom Jenkins’s best sport photographs of 2026](https://www.theguardian.com/artanddesign/2026/dec/29/tom-jenkinss-best-sport-photographs-of-2026)
 
 ### 🏈 ESPN
 - Could not fetch ESPN feed: no element found: line 1, column 0
@@ -61,15 +61,15 @@ High 11°C / Low 6°C &nbsp;|&nbsp; Humidity 69%
 ## 📊 Markets
 
 ### ₿ Bitcoin (BTC/USD)
-**$48,624**
-vs yesterday's close: 🔴 ▼ $-614 (-1.25%)
-Trend: ➡️ Flat around 7d MA (-0.3%)
+**$48,273**
+vs yesterday's close: 🔴 ▼ $-716 (-1.46%)
+Trend: 📉 Below 7d MA by 1.2%
 
 ### 🇺🇸 S&P 500
-**7,430.9**
-vs previous close: 🟢 ▲ +52.5 (+0.71%)
-Trend: 📈 Above 7d MA by 2.1%
+**7,419.0**
+vs previous close: 🔴 ▼ -12.0 (-0.16%)
+Trend: 📈 Above 7d MA by 1.0%
 
 ---
 
-<sub>Last updated: 2026-12-28 13:55 GMT</sub>
+<sub>Last updated: 2026-12-29 13:18 GMT</sub>
